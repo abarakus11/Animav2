@@ -1,3 +1,5 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "buildCommand": "mkdir -p dist && cp -R index.html assets dist/ && cat memoriais/750.part00 memoriais/750.part01 memoriais/750.part02 > dist/assets/memorial-anima-750.pdf",
+  "outputDirectory": "dist"
 }
