@@ -63,6 +63,27 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hd .pill{padding:9px 16px;border-radius:999px}
 .hd .pill:hover,.hd .pill[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
 .hd.is-solid .pill:hover,.hd.is-solid .pill[aria-current]{background:var(--cream);border-color:var(--cream);color:var(--ink)}
+/* catálogo e idiomas no canto do cabeçalho, junto do botão de franquia */
+.hd .hd-cat{display:inline-flex;align-items:center;gap:7px;padding:9px 16px 9px 13px}
+.hd-cat .cat-crest{width:auto;height:20px;overflow:hidden}
+.lang{display:flex;align-items:center;gap:8px;margin-left:4px}
+/* bandeiras de verdade: o tecido é cortado em faixas finas que sobem e descem em sequência, do mastro (esquerda) para a ponta solta, com luz na crista e sombra no vale da onda */
+.lang button{position:relative;display:block;width:34px;height:24px;padding:0;border:0;background:none;cursor:pointer;opacity:.5;filter:saturate(.5);transition:opacity .25s,filter .25s}
+.f-br{--fl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23009C3B'/%3E%3Cpath d='M15 2.3 27.4 10 15 17.7 2.6 10z' fill='%23FFDF00'/%3E%3Ccircle cx='15' cy='10' r='4.7' fill='%23002776'/%3E%3Cpath d='M10.5 9.1c3.1-.6 6.4.1 9.1 1.9' fill='none' stroke='%23fff' stroke-width='1'/%3E%3C/svg%3E")}
+.f-us{--fl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none' viewBox='0 0 30 20'%3E%3Crect width='30' height='20' fill='%23fff'/%3E%3Crect y='0.000' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='3.077' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='6.154' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='9.231' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='12.308' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='15.385' width='30' height='1.539' fill='%23B22234'/%3E%3Crect y='18.462' width='30' height='1.539' fill='%23B22234'/%3E%3Crect width='12' height='10.77' fill='%233C3B6E'/%3E%3Ccircle cx='1.20' cy='1.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='3.30' cy='1.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='5.40' cy='1.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='7.50' cy='1.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='9.60' cy='1.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='2.25' cy='2.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='4.35' cy='2.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='6.45' cy='2.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='8.55' cy='2.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='1.20' cy='4.60' r='.42' fill='%23fff'/%3E%3Ccircle cx='3.30' cy='4.60' r='.42' fill='%23fff'/%3E%3Ccircle cx='5.40' cy='4.60' r='.42' fill='%23fff'/%3E%3Ccircle cx='7.50' cy='4.60' r='.42' fill='%23fff'/%3E%3Ccircle cx='9.60' cy='4.60' r='.42' fill='%23fff'/%3E%3Ccircle cx='2.25' cy='6.35' r='.42' fill='%23fff'/%3E%3Ccircle cx='4.35' cy='6.35' r='.42' fill='%23fff'/%3E%3Ccircle cx='6.45' cy='6.35' r='.42' fill='%23fff'/%3E%3Ccircle cx='8.55' cy='6.35' r='.42' fill='%23fff'/%3E%3Ccircle cx='1.20' cy='8.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='3.30' cy='8.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='5.40' cy='8.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='7.50' cy='8.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='9.60' cy='8.10' r='.42' fill='%23fff'/%3E%3Ccircle cx='2.25' cy='9.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='4.35' cy='9.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='6.45' cy='9.85' r='.42' fill='%23fff'/%3E%3Ccircle cx='8.55' cy='9.85' r='.42' fill='%23fff'/%3E%3C/svg%3E")}
+.flag{position:absolute;inset:0;display:block;filter:drop-shadow(0 2px 2.5px rgba(20,16,10,.3))}
+.flag i{position:absolute;top:0;bottom:0;left:calc(var(--i) * 100% / 24);width:calc(100% / 24 + .5px);background:var(--fl) no-repeat;background-size:2400% 100%;background-position:calc(var(--i) / 23 * 100%) 0;
+  --a:calc(var(--i) * .1px);animation:flagWave 2s ease-in-out infinite;animation-delay:calc(var(--i) * .06s - 4s)}
+.flag i:first-child{border-radius:2px 0 0 2px}
+.flag i:last-child{border-radius:0 2px 2px 0}
+@keyframes flagWave{0%,100%{transform:translateY(calc(var(--a) * -1)) scaleY(1.02);filter:brightness(1.08)}50%{transform:translateY(var(--a)) scaleY(.98);filter:brightness(.86)}}
+.lang button[aria-pressed="false"] .flag i{animation-duration:2.8s}
+.lang button:hover{opacity:.9;filter:none}
+.lang button[aria-pressed="true"]{opacity:1;filter:none}
+.lang button[aria-pressed="true"]::after{content:"";position:absolute;left:3px;right:3px;bottom:-7px;height:2px;border-radius:2px;background:var(--gold)}
+.lang button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.flag i{animation:none}}
+@media (max-width:820px){.hd-end{gap:6px}.hd .hd-cat{display:grid;place-items:center;width:36px;height:36px;padding:0}.hd-cat span{display:none}.lang{gap:6px;margin-left:2px}.lang button{width:28px;height:20px}}
 
 /* ---------- abertura com a rolagem: palco fixo; os slides deslizam de um para o outro e, no fim, o anel sobe por cima do último ---------- */
 .desc{position:relative;z-index:1;height:calc(var(--H)*2.3);--H:max(100svh,600px)}
@@ -303,6 +324,8 @@ dialog.ficha[open]{animation:fin .45s var(--ez)}
 dialog.pdfv{border:0;padding:0;background:transparent;color:var(--ink);width:min(94vw,980px);height:min(92svh,1200px);max-width:none;max-height:none;overflow:visible}
 dialog.pdfv::backdrop{background:rgba(20,17,13,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 dialog.pdfv[open]{animation:fin .45s var(--ez)}
+dialog.pdfv.wide{width:min(96vw,1320px)}
+.pdfv.wide .pdfv-pg{width:100%}
 .pdfv-in{display:flex;flex-direction:column;height:100%;border-radius:var(--r);overflow:hidden;background:#E6DED1;box-shadow:0 40px 90px rgba(0,0,0,.45)}
 .pdfv-hd{display:flex;align-items:center;gap:14px;padding:12px 12px 12px clamp(18px,2.4vw,28px);background:var(--cream);border-bottom:1px solid rgba(35,31,27,.12)}
 .pdfv-hd div{flex:1;min-width:0}
@@ -626,7 +649,7 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
 .kb-lg{position:relative;display:block;width:calc(var(--w)*var(--ws,.8));aspect-ratio:var(--ar);margin-top:-6px}
 .kb-lg i{position:absolute;inset:0;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;background:var(--lg)}
 .kb-lg i:first-child{transform:translateY(1px);background:var(--ls,rgba(0,0,0,.5));opacity:.6}
-.kb small{position:absolute;left:clamp(14px,1.4vw,22px);bottom:clamp(11px,1.1vw,17px);font-size:12px;font-weight:500;line-height:1.2;color:var(--lg);opacity:.62}
+.kb small{position:absolute;left:clamp(14px,1.4vw,22px);bottom:clamp(11px,1.1vw,17px);font-size:12px;font-weight:500;line-height:1.2;color:var(--tx,var(--lg));opacity:.62}
 .kb:hover .kb-fc{transform:translateY(-3px)}
 .kb:hover .kb-fc::before{opacity:1}
 .kb.dn .kb-fc,.kb.hit .kb-fc{transform:translateY(calc(var(--d) - 3px));transition:transform .1s cubic-bezier(.4,0,.6,1)}
@@ -1245,7 +1268,9 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
   <a class="hd-logo" href="#abertura" aria-label="ANIMA Family Martial Arts Club, início"><svg class="hlogo-svg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267.2 100" fill="none"><g id="lg"><g transform="scale(0.25)"><path d="M199.43 32.77L177.69 0L156.42 32.77L165.72 46.25L148.05 51.14L124.33 37.43L133.87 65.55H221.05L231.97 37.19L207.79 51.61L189.89 46.14L199.43 32.77Z" fill="var(--crown,#B3942A)"/><path d="M147.25 166.2C149.91 164.21 152.62 162.34 155.34 160.56C180.59 144.00 211.49 133.34 242.14 137.94C250.34 139.18 258.36 141.65 265.70 145.50C283.60 154.88 295.05 170.65 302.21 185.06C307.68 196.13 310.64 206.34 312.04 212.20C311.49 214.00 311.12 215.86 310.94 217.74L298.39 220.64C298.39 220.55 298.00 218.30 297.07 214.65C293.80 201.72 283.70 171.35 258.85 158.42C239.11 148.11 206.68 152.39 176.05 165.50C231.52 186.82 226.97 243.58 226.91 244.17L212.37 242.85C212.72 242.88 212.11 232.17 212.01 231.58C211.08 223.55 208.80 215.64 205.07 208.45C193.35 185.88 165.73 179.46 143.75 170.88C143.31 170.70 142.46 170.44 141.99 170.26C145.88 167.32 146.11 167.05 147.25 166.20V166.2Z" fill="currentColor"/><path d="M38.33 128.35C41.51 132.41 45.63 137.41 50.56 143.1C51.15 143.77 51.73 144.44 52.32 145.11C67.76 162.71 90.48 186.07 117.95 206.63C158.86 237.26 198.57 252.68 235.62 252.68C254.42 252.68 272.58 248.71 289.84 240.70C291.91 239.77 293.98 238.78 296.03 237.69C300.47 235.36 304.84 232.76 309.14 229.89L302.07 219.26L301.05 217.75C300.63 218.01 300.26 218.28 299.85 218.54L298.19 219.59C297.28 220.18 296.40 220.70 295.50 221.25C275.09 233.42 254.33 238.28 233.95 237.92C229.08 237.87 224.2 237.48 219.38 236.81C150.12 227.52 86.94 163.12 58.26 129.53C57.06 128.10 55.89 126.76 54.82 125.44C52.33 122.40 50.15 119.72 48.33 117.44C44.54 119.57 41.88 121.30 40.39 122.35C39.46 123.05 38.99 123.37 38.99 123.40L38.61 123.69C38.52 125.03 38.41 126.58 38.32 128.33L38.33 128.35Z" fill="currentColor"/><path d="M294.08 272.79L289.38 265.75C289.12 265.92 288.88 266.07 288.62 266.25C288.48 266.34 288.33 266.45 288.18 266.54C284.47 268.94 280.79 271.1 277.05 272.99C189.60 318.23 97.15 234.08 54.53 186.56C54.09 186.09 53.66 185.60 53.25 185.13C49.42 180.87 46.06 176.96 43.14 173.45C41.66 171.63 40.26 169.92 39.00 168.36C39.59 176.16 40.43 184.81 41.69 194.29C46.19 199.38 51.26 204.92 56.87 210.71C57.63 211.49 58.39 212.25 59.15 213.05C72.32 226.51 88.29 241.16 106.28 254.62C147.18 285.25 186.90 300.67 223.95 300.67C238.49 300.67 252.62 298.30 266.28 293.51C270.81 291.94 275.27 290.10 279.68 288.00C281.25 287.27 282.81 286.51 284.35 285.7C286.01 284.82 287.68 283.88 289.34 282.92L294.07 272.79H294.08Z" fill="currentColor"/><path d="M51.67 244.15C53.95 251.19 56.49 258.14 59.29 264.97C59.61 265.78 59.96 266.62 60.32 267.48L61.07 269.32C61.43 270.14 61.77 270.98 62.13 271.78C63.03 273.88 63.97 275.95 64.96 278.02C69.78 282.43 74.83 286.87 80.12 291.25C84.76 295.11 89.60 298.93 94.60 302.67C95.39 303.28 96.20 303.87 97.00 304.42V304.45C137.06 333.88 175.95 348.71 212.28 348.71C216.14 348.71 219.93 348.54 223.73 348.19C226.67 347.95 229.62 347.60 232.54 347.13C238.38 346.20 244.16 344.89 249.83 343.13C252.66 339.89 255.46 336.53 258.24 333.03C261.48 328.88 264.67 324.50 267.73 320.04C267.81 319.92 267.90 319.81 267.99 319.66C263.34 322.20 258.70 324.36 254.03 326.20C249.47 327.98 244.89 329.44 240.30 330.58V330.61C180.35 345.65 120.53 307.89 78.16 269.96V269.93C74.49 266.69 70.97 263.42 67.59 260.18C61.83 254.69 56.52 249.29 51.67 244.15Z" fill="currentColor"/><path d="M36.97 157.15L37.08 162.43C37.37 169.50 37.87 175.95 38.54 182.23C40.76 203.35 45.14 224.08 51.68 244.17C53.96 251.21 56.50 258.15 59.30 264.98C59.62 265.80 59.97 266.64 60.33 267.50L61.08 269.34C61.44 270.16 61.78 271.00 62.14 271.8C63.04 273.90 63.98 275.97 64.97 278.04C65.90 280.06 66.84 282.01 67.80 283.97C68.91 286.21 70.07 288.47 71.27 290.74C71.68 291.59 72.17 292.50 72.70 293.43C76.61 300.76 81.02 308.11 85.73 315.27C86.75 316.84 87.83 318.49 88.94 320.09C91.92 324.40 95.07 328.67 98.54 333.11C129.65 372.56 166.52 394.78 176.45 398.40C177.04 398.64 177.62 398.79 177.99 398.90L178.35 398.99L178.67 398.90C179.11 398.82 179.65 398.67 180.39 398.38C189.42 395.02 220.84 376.24 249.83 343.16C252.66 339.92 255.46 336.56 258.24 333.06C261.48 328.91 264.67 324.53 267.73 320.07C267.81 319.95 267.90 319.84 267.99 319.68C268.98 318.28 269.92 316.83 270.82 315.40C275.49 308.35 279.84 301.12 283.69 293.97C284.16 293.12 284.62 292.24 285.06 291.42C286.38 289 287.63 286.49 288.83 284.04C289.01 283.68 289.19 283.31 289.36 282.95C291.14 279.31 292.78 275.77 294.00 272.99C294.03 272.94 294.06 272.88 294.09 272.82C294.68 271.48 295.26 270.16 295.79 268.91C296.34 267.62 296.87 266.31 297.33 265.05C303.64 249.69 308.63 233.75 312.31 217.43C312.48 216.76 312.62 216.09 312.75 215.42C311.82 210.83 308.89 198.57 302.21 185.08C302.15 185.73 302.06 186.40 301.98 187.07C300.78 196.38 299.15 205.53 297.07 214.60V214.66C296.60 216.90 296.09 219.13 295.53 221.29C293.90 227.86 292.00 234.37 289.87 240.73C288.78 244.18 287.6 247.59 286.34 250.98L286.17 251.42C286.08 251.65 285.99 251.89 285.88 252.12C283.72 258.02 281.26 263.95 278.52 269.93L278.29 270.16V270.48C277.94 271.27 277.53 272.11 277.09 273.02C276.19 274.98 275.13 277.17 273.99 279.36C271.54 284.24 268.97 289 266.31 293.55C265.72 294.61 265.14 295.62 264.52 296.65C261.69 301.38 258.62 306.20 255.09 311.4L254.89 311.68C254.28 312.56 253.66 313.41 253.05 314.25C249.28 319.63 245.11 324.97 240.73 330.14C240.59 330.28 240.47 330.46 240.32 330.61C234.80 337.1 229.22 342.93 223.73 348.21C203.99 367.26 185.69 378.79 178.36 382.52C169.02 377.73 141.54 360.12 116.14 330.37C111.67 325.09 107.47 319.71 103.73 314.40C103.00 313.41 102.27 312.41 101.62 311.39C100.05 309.08 98.50 306.77 97.01 304.47C95.35 301.81 93.71 299.21 92.08 296.53C88.72 290.87 85.45 284.91 82.42 278.83C80.99 275.94 79.59 272.99 78.27 270.16C78.25 270.10 78.22 270.04 78.19 269.98C75.50 264.11 73.13 258.42 70.83 252.32C70.77 252.12 70.66 251.82 70.54 251.56C70.46 251.36 70.37 251.12 70.31 250.89C65.76 238.63 62.05 225.99 59.18 213.08C57.28 204.49 55.77 195.76 54.63 186.97C54.60 186.86 54.60 186.71 54.57 186.59C53.81 180.78 53.26 174.79 52.84 168.34C52.73 166.94 52.67 165.86 52.61 164.76C52.33 158.57 52.23 152.81 52.33 147.64C52.33 146.77 52.35 145.94 52.35 145.13C52.50 139.61 52.77 135.40 53.03 132.60C54.48 131.70 56.27 130.67 58.31 129.56C68.07 124.30 84.41 117.06 108.13 111.51C114.34 110.09 120.27 108.83 125.70 107.80C125.99 107.72 126.12 107.69 126.23 107.69L126.55 107.66C127.89 107.37 129.20 107.13 130.49 106.90L130.96 106.81C131.43 106.76 131.92 106.67 132.42 106.58L133.59 106.41C157.82 102.27 183.78 101.57 207.95 104.28L208.4 104.34C208.60 104.37 208.75 104.37 208.89 104.37L209.65 104.48C211.08 104.66 212.57 104.84 214.15 105.10C217.01 105.48 220.02 105.88 223.26 106.44C224.14 106.56 224.99 106.70 225.84 106.85L227.41 107.08C228.58 107.28 229.78 107.55 231.00 107.78C231.47 107.87 231.73 107.90 232.02 107.96C237.95 109.10 243.38 110.26 248.64 111.51C275.01 117.70 292.29 126.00 301.51 131.26H301.54C302.07 131.54 302.60 131.87 303.06 132.16C303.12 132.19 303.17 132.22 303.23 132.25C303.67 132.50 304.08 132.77 304.43 132.97L319.47 141.45C319.19 135.72 318.74 128.57 318.42 125.94C318.30 124.89 318.22 124.37 318.22 124.37L318.10 123.78L318.02 123.73L317.63 123.44C317.63 123.44 317.16 123.08 316.23 122.38C314.74 121.33 312.09 119.61 308.29 117.48C306.80 116.64 305.10 115.73 303.23 114.77V114.71C292.49 109.16 275.70 102.09 252.10 96.61C243.60 94.62 235.40 92.92 227.69 91.65C225.87 91.29 224.00 91.00 222.26 90.75C220.97 90.52 219.69 90.30 218.49 90.13L216.88 89.93C215.48 89.76 214.17 89.57 212.86 89.40C202.17 87.97 191.42 87.16 180.68 86.98C154.98 86.56 129.52 90.83 104.59 96.61C77.14 102.98 58.57 111.71 48.38 117.48C44.58 119.61 41.93 121.34 40.44 122.38C39.51 123.08 39.04 123.41 39.04 123.44L38.65 123.73L38.57 123.78L38.45 124.37C38.45 124.37 38.37 124.90 38.25 125.94C37.94 128.57 37.49 132.92 37.20 138.64C36.91 144.43 36.81 150.64 37.00 157.16L36.97 157.15Z" fill="currentColor"/><path d="M339.90 234.21V251.69H356.44C356.44 245.73 356.44 240.62 356.44 234.21C351.41 234.21 346.10 234.21 339.90 234.21Z" fill="currentColor"/><path d="M0 234.16C0 240.47 0 245.62 0 251.69C5.65 251.69 10.64 251.69 16.54 251.69C16.54 245.56 16.54 240.12 16.54 234.16C10.53 234.16 5.18 234.16 0 234.16Z" fill="currentColor"/></g><g transform="translate(107.33,31.00) scale(0.40) translate(-403.44,-127.76)"><path d="M457.34 127.76H430.97C424.4 141.38 418.68 156.57 413.8 173.33C408.92 190.09 405.47 206.05 403.44 221.22H419.96C420.92 215.62 421.94 210.35 423 205.43L424.16 199.63H464.01C465.75 207.55 467.15 214.75 468.21 221.22H484.87C482.84 206.06 479.39 190.09 474.51 173.33C469.63 156.57 463.91 141.38 457.34 127.76ZM427.06 185.86C431.02 168.96 435.85 154.47 441.55 142.39H446.77C452.37 154.56 457.2 169.05 461.26 185.86H427.07H427.06Z" fill="currentColor"/><path d="M557.17 195.43L513.41 127.76H498.34V221.22H514.71L513.7 153.70L557.6 221.22H572.38V127.76H556.15L557.17 195.43Z" fill="currentColor"/><path d="M604.86 127.76H588.49V221.22H604.86V127.76Z" fill="currentColor"/><path d="M661.39 176.44L635.46 127.76H620.97V221.22H636.62L635.6 154.57L658.35 197.17H664.58L687.19 154.86L686.32 221.22H701.97V127.76H687.48L661.39 176.44Z" fill="currentColor"/><path d="M786.37 173.33C781.49 156.57 775.77 141.38 769.2 127.76H742.83C736.26 141.38 730.54 156.57 725.66 173.33C720.78 190.09 717.33 206.05 715.3 221.22H731.82C732.78 215.62 733.8 210.35 734.86 205.43L736.02 199.63H775.87C777.61 207.55 779.01 214.75 780.07 221.22H796.73C794.7 206.06 791.25 190.09 786.37 173.33ZM738.92 185.86C742.88 168.96 747.71 154.47 753.41 142.39H758.63C764.23 154.56 769.06 169.05 773.12 185.86H738.93H738.92Z" fill="currentColor"/></g></g></svg></a>
     <nav class="seg" aria-label="Seções"><a href="#oferece">O clube</a><a href="#modalidades">Modalidades</a></nav>
   <div class="hd-end">
+    <a class="pill hd-cat" href="assets/catalogo-anima-2026.pdf" data-pdf="wide" data-k="ANIMA 2026" data-t="Catálogo institucional" target="_blank" rel="noopener" aria-label="Abrir o catálogo institucional (PDF)"><svg class="cat-crest" viewBox="8.6 -1 72 102" aria-hidden="true" focusable="false"><use href="#lg"/></svg><span>Catálogo</span></a>
     <a class="pill hd-fr" href="#franquia"><span class="lg">Seja um franqueado</span><span class="sm">Franquia</span></a>
+    <div class="lang" role="group" aria-label="Idioma"><button type="button" data-lang="pt" aria-pressed="true" aria-label="Português" title="Português"><span class="flag f-br" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i></span></button><button type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English"><span class="flag f-us" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i></span></button></div>
   </div>
 </header>
 <div class="wrap">
@@ -1541,9 +1566,9 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
   <h2 class="h2x rise">Marcas que caminham conosco.</h2>
   <p class="lead">Os parceiros oficiais do clube e a rede de empresas aliadas.</p>
   <ul class="keys" id="keys" aria-label="Parceiros oficiais">
-    <li class="kb" style="--f:#6A5544;--f2:#4F3E31;--s:#2A1F17;--lg:#F5F1EA"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Topper" style="--m:url(assets/topper.svg);--ar:3.62;--w:57%"><i></i><i></i></span><small>Esporte</small></span></li>
-    <li class="kb" style="--f:#D2AF45;--f2:#BF9A2B;--s:#7A5E1C;--lg:#231F1B;--hl:rgba(255,246,214,.5);--ls:rgba(255,240,200,.55)"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Rainha" style="--m:url(assets/rainha.svg);--ar:5.51;--w:66%"><i></i><i></i></span><small>Esporte</small></span></li>
-    <li class="kb" style="--f:#38312A;--f2:#231F1B;--s:#0E0C0A;--lg:#F5F1EA"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Claro" style="--m:url(assets/claro.svg);--ar:2.833;--w:52%"><i></i><i></i></span><small>Internet e telefonia</small></span></li>
+    <li class="kb" style="--f:#6A5544;--f2:#4F3E31;--s:#2A1F17;--lg:#F5F1EA"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Topper" style="--m:url(assets/topper2.webp);--ar:1.492;--w:37%"><i></i><i></i></span><small>Esporte</small></span></li>
+    <li class="kb" style="--f:#D2AF45;--f2:#BF9A2B;--s:#7A5E1C;--lg:#231F1B;--hl:rgba(255,246,214,.5);--ls:rgba(255,240,200,.55)"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Rainha" style="--m:url(assets/rainha2.webp);--ar:2.059;--w:46%"><i></i><i></i></span><small>Esporte</small></span></li>
+    <li class="kb" style="--f:#FFFFFF;--f2:#F1EBE1;--s:#CDBFAA;--lg:#DA291C;--ls:rgba(255,255,255,.9);--hl:rgba(255,255,255,.95);--tx:#6E5F50"><span class="kb-sd" aria-hidden="true"></span><span class="kb-fc"><span class="kb-lg" role="img" aria-label="Claro" style="--m:url(assets/claro.svg);--ar:2.833;--w:52%"><i></i><i></i></span><small>Internet e telefonia</small></span></li>
   </ul>
   <div class="net" id="rede">
     <div class="net-h">
@@ -1614,7 +1639,7 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
   </div>
   <nav class="ft-nav" aria-label="Navegação do rodapé">
     <ul>
-      <li><a href="#oferece">O clube</a></li><li><a href="#modalidades">Modalidades</a></li><li><a href="#espacos">Por dentro do clube</a></li><li><a href="#planos">Planos</a></li><li><a href="#bolsas">Bolsas</a></li><li><a href="#unidades">Unidades</a></li><li><a href="#franquia">Franquia</a></li><li><a href="#parceiros">Parceiros</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#local">Como chegar</a></li><li><a href="https://animafamily.com.br/catalogo/ANIMAFAMILY_Catalogo-Institucional-2026_PT-BR.pdf" target="_blank" rel="noopener">Catálogo institucional (PDF)</a></li>
+      <li><a href="#oferece">O clube</a></li><li><a href="#modalidades">Modalidades</a></li><li><a href="#espacos">Por dentro do clube</a></li><li><a href="#planos">Planos</a></li><li><a href="#bolsas">Bolsas</a></li><li><a href="#unidades">Unidades</a></li><li><a href="#franquia">Franquia</a></li><li><a href="#parceiros">Parceiros</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#local">Como chegar</a></li><li><a href="assets/catalogo-anima-2026.pdf" data-pdf="wide" data-k="ANIMA 2026" data-t="Catálogo institucional" target="_blank" rel="noopener">Catálogo institucional (PDF)</a></li>
     </ul>
   </nav>
   <p class="ft-legal">© 2026 ANIMA Family Martial Arts Club. CNPJ 61.064.292/0001-10. Todos os direitos reservados. São Paulo, SP, Brasil.</p>
@@ -1626,7 +1651,7 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
 <dialog class="pdfv" id="pdfv" aria-labelledby="pdfvT">
   <div class="pdfv-in">
     <header class="pdfv-hd">
-      <div><span class="lab">Memorial de investimento</span><b id="pdfvT"></b></div>
+      <div><span class="lab" id="pdfvK">Memorial de investimento</span><b id="pdfvT"></b></div>
       <span class="pdfv-n" id="pdfvN" aria-live="polite"></span>
       <button class="rbtn pdfv-x" id="pdfvX" type="button" aria-label="Fechar memorial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </header>
@@ -1655,6 +1680,547 @@ dialog.pdfv[open]{animation:fin .45s var(--ez)}
 </dialog>
 
 <script>
+/* ============ idioma: português (padrão) ou inglês, escolhido pelas bandeiras do topo. O texto em português é o do HTML; em inglês, a tradução entra antes do resto do site montar a página ============ */
+var LANG = (function(){
+  var h = location.hash;
+  if (h === '#en') return 'en';
+  if (h === '#pt') return 'pt';
+  try { return localStorage.getItem('anima-lang') === 'en' ? 'en' : 'pt'; } catch (e){ return 'pt'; }
+})();
+var LOC = LANG === 'en' ? 'en-US' : 'pt-BR';
+var EN = {
+"O clube": "The club",
+"Modalidades": "Programs",
+"Seja um franqueado": "Become a franchisee",
+"Franquia": "Franchise",
+"Catálogo": "Catalog",
+"Corpo, mente": "Body, mind",
+"e performance": "& performance",
+"em um só clube.": "in one club.",
+"Artes marciais, calistenia e saúde integrativa para toda a família, em um clube de alto padrão em São Paulo.": "Martial arts, calisthenics and integrative health for the whole family, in a premium club in São Paulo.",
+"Planos e valores": "Plans and pricing",
+"Ver planos": "See plans",
+"Aberto": "Open",
+"Seg a Dom, 7h às 23h": "Mon to Sun, 7 am to 11 pm",
+"Agendar aula experimental": "Book a trial class",
+"Aula experimental": "Trial class",
+"Conheça": "Step onto",
+"o tatame": "the mat",
+"na prática.": "and try it.",
+"Sem contrato, sem pressão e sem depósito antecipado: só você, o tatame e o seu potencial.": "No contract, no pressure and no upfront deposit: just you, the mat and your potential.",
+"Primeira aula": "First class",
+"Condição especial": "Special offer",
+"Planos ANIMA": "ANIMA plans",
+"Treine": "Train",
+"no seu": "at your",
+"ritmo.": "own pace.",
+"Do primeiro passo ao acesso completo, com cobrança mensal, trimestral ou anual.": "From the first step to full access, billed monthly, quarterly or yearly.",
+"Planos": "Plans",
+"Initium, Virtus e Apex, mais Day Use e Família": "Initium, Virtus and Apex, plus Day Use and Family",
+"Boxe": "Boxing",
+"Footwork,": "Footwork,",
+"potência": "power",
+"e confiança.": "& confidence.",
+"Defesa, esquivas e combinações de socos, no saco de pancada e no ringue.": "Defense, slips and punch combinations, on the heavy bag and in the ring.",
+"Turmas": "Classes",
+"Todos os níveis, masculino e feminino": "All levels, men and women",
+"Agendar aula de Boxe": "Book a boxing class",
+"Technogym & Rogue": "Technogym & Rogue",
+"Professores certificados": "Certified coaches",
+"Sauna & banho de gelo": "Sauna & ice bath",
+"Parceiros Topper e Rainha": "Partners Topper and Rainha",
+"Gire e abra um tema": "Spin and open a topic",
+"Tudo o que o clube oferece": "Everything the club offers",
+"Ver tudo sobre este tema": "See everything about this topic",
+"O que inclui": "What it includes",
+"O tatame ensina": "The mat teaches",
+"o que a vida cobra.": "what life demands.",
+"Do tatame ao recovery, escolha por onde começar.": "From the mat to recovery, choose where to start.",
+"Modalidades e terapias": "Programs and therapies",
+"Artes marciais no tatame": "Martial arts on the mat",
+"Planos, do Initium ao Apex": "Plans, from Initium to Apex",
+"Por dentro do clube": "Inside the club",
+"Ficha completa": "Full details",
+"Escolha seu plano em segundos.": "Choose your plan in seconds.",
+"Sem taxas escondidas. Cancele quando quiser. Faça uma aula experimental antes de decidir.": "No hidden fees. Cancel anytime. Take a trial class before you decide.",
+"Mensal": "Monthly",
+"Trimestral": "Quarterly",
+"Anual": "Yearly",
+"O primeiro passo: coragem para começar, base para evoluir.": "The first step: the courage to start, the foundation to grow.",
+"/mês": "/month",
+"Cobrança mensal, sem fidelidade": "Billed monthly, no commitment",
+"Cobrança trimestral, 10% de desconto": "Billed quarterly, 10% off",
+"Cobrança anual, 20% de desconto": "Billed yearly, 20% off",
+"1 modalidade de artes marciais à escolha": "1 martial arts program of your choice",
+"Calistenia premium Technogym & Rogue": "Premium calisthenics with Technogym & Rogue",
+"Aulas coletivas da modalidade escolhida": "Group classes in your chosen program",
+"Acesso 7h às 23h, todos os dias": "Access from 7 am to 11 pm, every day",
+"Todas as modalidades de artes marciais": "All martial arts programs",
+"Sauna, gelo e sala de recovery": "Sauna, ice and recovery room",
+"Personal trainer e avaliação física": "Personal trainer and fitness assessment",
+"Armário, toalha e estacionamento": "Locker, towel and parking",
+"Melhor custo-benefício": "Best value",
+"Disciplina que vira rotina. Força que vira resultado.": "Discipline that becomes routine. Strength that becomes results.",
+"Tudo do plano Initium": "Everything in Initium",
+"Aulas coletivas ilimitadas": "Unlimited group classes",
+"Avaliação física inicial e app de treinos": "Initial fitness assessment and training app",
+"Armário individual, toalha e estacionamento": "Private locker, towel and parking",
+"Sauna seca e banho de gelo ilimitados": "Unlimited dry sauna and ice bath",
+"1 sessão de personal trainer/mês": "1 personal training session/month",
+"Reavaliação física a cada 3 meses": "Fitness reassessment every 3 months",
+"Prioridade em horários de pico": "Priority at peak hours",
+"Área VIP, EMS e consultoria nutricional": "VIP area, EMS and nutrition coaching",
+"Começar agora": "Start now",
+"Plano exclusivo": "Exclusive plan",
+"No ápice do clube: performance máxima, exclusividade e evolução sem limites.": "The top of the club: peak performance, exclusivity and limitless progress.",
+"Tudo do plano Virtus": "Everything in Virtus",
+"Acesso à área VIP e sala de recovery premium": "Access to the VIP area and premium recovery room",
+"2 sessões de personal trainer/mês": "2 personal training sessions/month",
+"1 sessão experimental EMS/mês": "1 EMS trial session/month",
+"Consultoria nutricional e plano alimentar": "Nutrition coaching and meal plan",
+"Check-up físico completo trimestral": "Full quarterly physical check-up",
+"Workshops, masterclasses e eventos exclusivos": "Workshops, masterclasses and exclusive events",
+"Estacionamento VIP e atendimento prioritário": "VIP parking and priority service",
+"Desconto exclusivo na loja do clube": "Exclusive discount at the club store",
+"Kit welcome ANIMA": "ANIMA welcome kit",
+"Quero este plano": "I want this plan",
+"/dia": "/day",
+"Sinta o clube por um dia: tatame, força e bem-estar no seu ritmo. Sem mensalidade, válido no dia da visita.": "Feel the club for a day: mat, strength and wellness at your own pace. No membership, valid on the day of your visit.",
+"1 aula no dia da visita": "1 class on the day of your visit",
+"Modalidade à sua escolha": "Program of your choice",
+"Acesso às áreas comuns no dia": "Access to common areas for the day",
+"Sem fidelidade ou contrato": "No commitment or contract",
+"Horário conforme grade do dia": "Times according to the day's schedule",
+"Armário, toalha e recovery": "Locker, towel and recovery",
+"Reservar day use": "Book a day use",
+"Família": "Family",
+"Disciplina e saúde que toda a família treina, evolui e compartilha. Base: cônjuge + 1º filho.": "Discipline and health the whole family trains, grows and shares. Base: spouse + 1st child.",
+"Tudo do plano Virtus para a família": "Everything in Virtus for the family",
+"Base cônjuge + 1º filho: R$ 1.500/mês": "Base spouse + 1st child: R$ 1,500/month",
+"2º dependente: +R$ 350/mês": "2nd dependent: +R$ 350/month",
+"3º dependente: +R$ 280/mês": "3rd dependent: +R$ 280/month",
+"4º dependente em diante: +R$ 220/mês cada": "4th dependent onward: +R$ 220/month each",
+"2 sessões de personal/mês (família)": "2 personal training sessions/month (family)",
+"Eventos exclusivos e days off família": "Exclusive events and family days off",
+"Quero o plano família": "I want the family plan",
+"Periodicidade": "Billing period",
+"Bolsas de estudo": "Scholarships",
+"Programa social": "Social program",
+"Estudantes da região": "Local students",
+"Bolsas para estudantes da região.": "Scholarships for local students.",
+"Uma casa se mede pela geração que forma.": "A house is measured by the generation it raises.",
+"A ANIMA reserva vagas com condições especiais para jovens da comunidade ao redor da academia, porque disciplina, saúde e oportunidade devem estar ao alcance de quem mora perto do clube.": "ANIMA sets aside spots with special terms for young people from the community around the club, because discipline, health and opportunity should be within reach of those who live nearby.",
+"Quer saber se há bolsa disponível?": "Want to know if a scholarship is available?",
+"Entre em contato informando idade, escola, bairro e modalidade de interesse. Nossa equipe responde com orientação sobre documentação, entrevista e próximos passos.": "Get in touch with your age, school, neighborhood and program of interest. Our team replies with guidance on documents, the interview and next steps.",
+"Comprovante de matrícula escolar ou universitária": "Proof of school or university enrollment",
+"Comprovante de residência na região da academia": "Proof of residence near the club",
+"Disponibilidade mínima de frequência semanal": "Minimum weekly attendance availability",
+"Consultar bolsa no WhatsApp": "Ask about a scholarship on WhatsApp",
+"Passe de bolsista": "Scholarship pass",
+"Bolsa de estudo": "Scholarship",
+"Para": "For",
+"Onde": "Where",
+"Vagas": "Spots",
+"Limitadas por ciclo": "Limited per cycle",
+"Critério": "Criteria",
+"Vagas limitadas": "Limited spots",
+"Mantemos um número reduzido de bolsas ativas por ciclo, com acompanhamento próximo da coordenação e dos professores.": "We keep a small number of active scholarships per cycle, closely followed by the coordinators and coaches.",
+"Público": "Who it is for",
+"Prioridade para quem estuda e mora na Vila São Francisco, Jardim Taquaral, Interlagos e bairros vizinhos à Rua Enxovia.": "Priority for those who study and live in Vila São Francisco, Jardim Taquaral, Interlagos and neighborhoods near Rua Enxovia.",
+"Cobertura": "Coverage",
+"Artes marciais e movimento": "Martial arts and movement",
+"As bolsas podem incluir modalidades infantis e juvenis, calistenia orientada e acompanhamento integrado conforme o perfil do aluno.": "Scholarships may include kids and youth programs, coached calisthenics and integrated support according to each student's profile.",
+"Força": "Strength",
+"Disciplina": "Discipline",
+"Performance": "Performance",
+"Artes marciais": "Martial arts",
+"Transformação": "Transformation",
+"Bem-estar": "Wellness",
+"Longevidade": "Longevity",
+"Foco": "Focus",
+"Resiliência": "Resilience",
+"Comunidade": "Community",
+"Equilíbrio": "Balance",
+"Recuperação": "Recovery",
+"Expansão nacional": "National expansion",
+"Próximas unidades.": "Upcoming locations.",
+"A ANIMA chega a novas cidades com o mesmo padrão de clube família. Clique em uma cidade para ver a inauguração.": "ANIMA is coming to new cities with the same family club standard. Click a city to see its opening.",
+"Quer ser avisado da inauguração?": "Want to hear about the opening?",
+"Quero ser avisado": "Notify me",
+"Próxima inauguração": "Next opening",
+"Em breve": "Coming soon",
+"8 de janeiro de 2027": "January 8, 2027",
+"30 de outubro de 2027": "October 30, 2027",
+"15 de dezembro de 2027": "December 15, 2027",
+"25 de janeiro de 2028": "January 25, 2028",
+"10 de março de 2028": "March 10, 2028",
+"21 de abril de 2028": "April 21, 2028",
+"Interior de São Paulo": "São Paulo countryside",
+"Primeira unidade da rede. Clube família com artes marciais, performance e bem-estar no mesmo endereço.": "The network's first location. A family club with martial arts, performance and wellness under one roof.",
+"A ANIMA chega à Ilha com o mesmo padrão de clube família, do tatame ao recovery.": "ANIMA arrives on the Island with the same family club standard, from the mat to recovery.",
+"Expansão no interior paulista, para famílias que treinam juntas o ano inteiro.": "Expansion into the São Paulo countryside, for families who train together all year round.",
+"A capital ganha um clube ANIMA com a mesma entrega de artes, performance e bem-estar.": "The capital gets an ANIMA club with the same martial arts, performance and wellness.",
+"Nordeste na rota da rede: inauguração confirmada com o padrão nacional ANIMA.": "The Northeast joins the network: opening confirmed with the national ANIMA standard.",
+"A rede fecha o ciclo Sul com um clube família em Porto Alegre.": "The network completes the South with a family club in Porto Alegre.",
+"Mapa do Brasil com as próximas unidades ANIMA": "Map of Brazil with the upcoming ANIMA locations",
+"Leve a ANIMA para a sua cidade.": "Bring ANIMA to your city.",
+"Escolha o formato da unidade. Cada metragem abre o memorial de investimento e a Circular de Oferta de Franquia.": "Choose the location format. Each size opens the investment memorandum and the Franchise Disclosure Document.",
+"Formato ANIMA 250": "ANIMA 250 format",
+"Formato ANIMA 375": "ANIMA 375 format",
+"Formato ANIMA 750": "ANIMA 750 format",
+"Abrir memorial": "Open memorandum",
+"Memorial de investimento": "Investment memorandum",
+"Memorial": "Memorandum",
+"Fechar memorial": "Close memorandum",
+"Carregando o memorial…": "Loading the memorandum…",
+"Carregando o memorial: ": "Loading the memorandum: ",
+"Parceiros": "Partners",
+"Marcas que caminham conosco.": "Brands that walk with us.",
+"Os parceiros oficiais do clube e a rede de empresas aliadas.": "The club's official partners and its network of allied companies.",
+"Esporte": "Sports",
+"Internet e telefonia": "Internet and phone",
+"Rede FIC": "FIC Network",
+"empresas aliadas": "allied companies",
+"Empresas aliadas com benefícios exclusivos para alunos do clube.": "Allied companies with exclusive benefits for club members.",
+"Marcas e empresas alinhadas ao bem-estar, performance e estilo de vida ativo.": "Brands and companies aligned with wellness, performance and an active lifestyle.",
+"Quero ser parceiro da ANIMA": "I want to partner with ANIMA",
+"Parceiros oficiais": "Official partners",
+"Perguntas frequentes": "FAQ",
+"Tire suas dúvidas.": "Get your answers.",
+"O que mais perguntam antes da primeira aula.": "What people ask most before their first class.",
+"Ainda com dúvida?": "Still have questions?",
+"Fale com o clube.": "Talk to the club.",
+"Fale com a nossa equipe no WhatsApp: ela ajuda você a escolher a melhor rota de treino.": "Talk to our team on WhatsApp: they will help you choose the best training path.",
+"Falar no WhatsApp": "Chat on WhatsApp",
+"Preciso ter experiência para começar?": "Do I need experience to start?",
+"Não. Temos turmas para todos os níveis, do iniciante absoluto ao avançado. A avaliação física inicial garante um plano seguro e personalizado.": "No. We have classes for every level, from complete beginners to advanced. The initial fitness assessment ensures a safe, personalized plan.",
+"Preciso pagar algo para fazer a aula experimental?": "Do I have to pay anything for the trial class?",
+"Não é preciso fazer nenhum depósito para agendar. A aula experimental tem condição especial e não gera compromisso: você conhece o espaço, experimenta uma modalidade e conversa com nossos professores.": "No deposit is needed to book. The trial class comes with a special offer and no commitment: you see the space, try a program and talk with our coaches.",
+"Posso treinar calistenia e artes marciais no mesmo plano?": "Can I train calisthenics and martial arts on the same plan?",
+"Sim. O Initium inclui calistenia + 1 modalidade de artes marciais. A partir do Virtus, você tem acesso a todas as modalidades com aulas coletivas ilimitadas.": "Yes. Initium includes calisthenics + 1 martial arts program. From Virtus up, you get every program with unlimited group classes.",
+"Tem estacionamento?": "Is there parking?",
+"Sim, estacionamento conveniado para alunos, no próprio endereço do clube.": "Yes, partner parking for members, at the club's own address.",
+"Pronto para evoluir?": "Ready to level up?",
+"Seu primeiro treino começa aqui.": "Your first workout starts here.",
+"Agende a aula experimental pelo WhatsApp com Carlos Eber, Agente ANIMA, em condição especial e sem nenhum valor antecipado.": "Book your trial class on WhatsApp with Carlos Eber, ANIMA Agent, with a special offer and nothing paid upfront.",
+"Ligar: (11) 5196-5410": "Call: +55 11 5196-5410",
+"Onde estamos": "Where we are",
+"Vila São Francisco, São Paulo. Escolha de onde você vem para ver a rota a pé até o clube.": "Vila São Francisco, São Paulo. Choose where you are coming from to see the walking route to the club.",
+"Estação Morumbi": "Morumbi Station",
+"Linha 9 Esmeralda": "Line 9 Emerald",
+"1,1 km, cerca de 15 min a pé": "1.1 km, about a 15 min walk",
+"Estação Borba Gato": "Borba Gato Station",
+"Linha 5 Lilás": "Line 5 Lilac",
+"1,1 km, cerca de 14 min a pé": "1.1 km, about a 14 min walk",
+"Endereço": "Address",
+"Horário": "Hours",
+"Seg a Dom, das 7h às 23h": "Mon to Sun, 7 am to 11 pm",
+"Carlos Eber, Agente ANIMA": "Carlos Eber, ANIMA Agent",
+"Telefone": "Phone",
+"Abrir no Maps": "Open in Maps",
+"Mapa: colaboradores do OpenStreetMap": "Map: OpenStreetMap contributors",
+"Rota a pé até o clube": "Walking route to the club",
+"Mapa da região da Rua Enxovia, 394, com as rotas a pé desde as estações Morumbi e Borba Gato": "Map of the area around Rua Enxovia, 394, with walking routes from Morumbi and Borba Gato stations",
+"O clube de artes marciais e bem-estar que São Paulo esperava.": "The martial arts and wellness club São Paulo was waiting for.",
+"Bolsas": "Scholarships",
+"Unidades": "Locations",
+"Como chegar": "Getting here",
+"Catálogo institucional (PDF)": "Institutional catalog (PDF)",
+"© 2026 ANIMA Family Martial Arts Club. CNPJ 61.064.292/0001-10. Todos os direitos reservados. São Paulo, SP, Brasil.": "© 2026 ANIMA Family Martial Arts Club. CNPJ 61.064.292/0001-10. All rights reserved. São Paulo, SP, Brazil.",
+"Estudo de design e animação para o novo site da ANIMA.": "Design and animation study for the new ANIMA website.",
+"Os slides da abertura trocam pelas setas ou sozinhos; com a rolagem, o anel do quimono sobe por cima da abertura, e a página segue pelas modalidades, pelos espaços e pela franquia. As fotos e os textos vêm dos materiais e do site atual do clube.": "The opening slides change with the arrows or on their own; as you scroll, the kimono ring rises over the opening, and the page continues through programs, spaces and the franchise. Photos and copy come from the club's materials and current website.",
+"Textos, preços e links das seções novas vêm do site atual do clube. O mapa de como chegar usa dados do OpenStreetMap, e as rotas a pé são estimativas.": "Copy, prices and links in the new sections come from the club's current website. The directions map uses OpenStreetMap data, and walking routes are estimates.",
+"Navegação do rodapé": "Footer navigation",
+"ANIMA Family Martial Arts Club, início": "ANIMA Family Martial Arts Club, home",
+"Seções": "Sections",
+"Abertura": "Opening",
+"carrossel": "carousel",
+"Escolher slide": "Choose slide",
+"Slide 1: O clube": "Slide 1: The club",
+"Slide 2: Aula experimental": "Slide 2: Trial class",
+"Slide 3: Planos": "Slide 3: Plans",
+"Slide 4: Boxe": "Slide 4: Boxing",
+"Slide anterior": "Previous slide",
+"Próximo slide": "Next slide",
+"Temas do clube": "Club topics",
+"Tema anterior": "Previous topic",
+"Próximo tema": "Next topic",
+"A seguir": "Up next",
+"Anterior": "Previous",
+"Próximo": "Next",
+"Fechar ficha": "Close details",
+"Idioma": "Language",
+"Abrir ficha: ": "Open details: ",
+"Kimono ANIMA com o brasão bordado no peito e a faixa preta de ponteira dourada": "ANIMA kimono with the crest embroidered on the chest and a black belt with a gold tip",
+"Par de luvas de boxe ANIMA pretas com o brasão dourado, penduradas pelos cordões": "Pair of black ANIMA boxing gloves with the gold crest, hanging by their laces",
+"Lutador de kimono ANIMA, de corpo inteiro, amarrando a faixa preta com o brasão e a ponteira dourada": "Full-length fighter in an ANIMA kimono tying the black belt with the crest and gold tip",
+"Lutador de luvas ANIMA socando o saco de pancada do clube": "Fighter in ANIMA gloves hitting the club's heavy bag",
+"Bolsa de treino verde da ANIMA, aberta, com o kimono e a luva de boxe do clube dentro": "Open green ANIMA gym bag with the club's kimono and boxing glove inside",
+"Crianças de kimono no tatame da ANIMA, treinando judô com a professora": "Kids in kimonos on the ANIMA mat, training judo with their coach",
+"Faixa preta com o brasão da ANIMA bordado e a ponteira dourada": "Black belt with the embroidered ANIMA crest and gold tip",
+"Dojo da ANIMA com o brasão iluminado na parede e um lutador de kimono": "ANIMA dojo with the lit crest on the wall and a fighter in a kimono",
+"Masculino & feminino": "Men & women",
+"Graduação por faixa, do iniciante ao avançado.": "Belt ranking, from beginner to advanced.",
+"Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal no tatame, com graduação por faixa e progressão para todos os níveis.": "Jiu-Jitsu, Judo, Kickboxing and Self-Defense on the mat, with belt ranking and progression for every level.",
+"Jiu-Jítsu": "Jiu-Jitsu",
+"Alavancas, quedas e controle no solo para autodefesa e performance no tatame.": "Leverage, takedowns and ground control for self-defense and performance on the mat.",
+"Judô": "Judo",
+"Quedas, equilíbrio e força funcional com base olímpica para adultos e jovens.": "Throws, balance and functional strength with an Olympic foundation for adults and youth.",
+"Kickboxing": "Kickboxing",
+"Potência, resistência e técnica de combate dinâmica integrada ao treino híbrido.": "Power, endurance and dynamic fighting technique built into hybrid training.",
+"Defesa Pessoal": "Self-Defense",
+"Técnicas práticas de proteção, prevenção e reação para situações reais do dia a dia.": "Practical techniques for protection, prevention and response in real everyday situations.",
+"Olá! Quero agendar minha aula experimental na ANIMA.": "Hi! I would like to book my trial class at ANIMA.",
+"Turma de jiu-jítsu treinando em duplas no tatame da ANIMA, com o brasão iluminado na parede": "Jiu-jitsu class training in pairs on the ANIMA mat, with the lit crest on the wall",
+"Força, agilidade e confiança em cada treino.": "Strength, agility and confidence in every session.",
+"Footwork, defesa e combinações de socos para força, agilidade e confiança.": "Footwork, defense and punch combinations for strength, agility and confidence.",
+"Footwork e defesa avançada": "Footwork and advanced defense",
+"Trabalho no saco e mitts": "Bag and mitt work",
+"Sparring técnico supervisionado": "Supervised technical sparring",
+"Condicionamento explosivo": "Explosive conditioning",
+"Turmas para todos os níveis": "Classes for every level",
+"Olá! Gostaria de agendar uma aula experimental de Boxe na ANIMA.": "Hi! I would like to book a boxing trial class at ANIMA.",
+"Treino de boxe no ringue da ANIMA, com o professor segurando a manopla": "Boxing session in the ANIMA ring, with the coach holding the mitt",
+"Programa infantil": "Kids program",
+"De 4 a 12 anos": "Ages 4 to 12",
+"Turmas reduzidas e supervisionadas, com espaço próprio no clube.": "Small, supervised classes with their own space in the club.",
+"Judô Kids e Karatê em turmas reduzidas e supervisionadas, mais o espaço infantil do clube.": "Kids Judo and Karate in small, supervised classes, plus the club's kids area.",
+"Judô Kids": "Kids Judo",
+"Judô olímpico adaptado à infância, com foco em disciplina, coordenação, respeito e diversão segura.": "Olympic judo adapted for children, focused on discipline, coordination, respect and safe fun.",
+"Karatê": "Karate",
+"Karatê para crianças com técnica progressiva, foco, respeito e desenvolvimento emocional.": "Karate for kids with progressive technique, focus, respect and emotional growth.",
+"Balanços suspensos, rede sensorial e plataformas de movimento": "Suspended swings, sensory net and movement platforms",
+"Parede de escalada infantil e circuito motor completo": "Kids climbing wall and full motor circuit",
+"Piso emborrachado, obstáculos e estações de equilíbrio": "Rubber flooring, obstacles and balance stations",
+"Estímulo à coordenação, foco, socialização e autoconfiança": "Builds coordination, focus, social skills and self-confidence",
+"Agendar aula infantil": "Book a kids class",
+"Olá! Gostaria de agendar uma aula experimental de Judô Kids na ANIMA.": "Hi! I would like to book a Kids Judo trial class at ANIMA.",
+"Espaço infantil da ANIMA": "ANIMA kids area",
+"Calistenia": "Calisthenics",
+"Corpo & mente": "Body & mind",
+"Treino com o peso do corpo, no parque de calistenia do clube.": "Bodyweight training in the club's calisthenics park.",
+"Força, mobilidade e controle corporal com treinos de peso corporal e progressões técnicas.": "Strength, mobility and body control with bodyweight training and technical progressions.",
+"Barra fixa, paralelas e anéis olímpicos": "Pull-up bar, parallel bars and Olympic rings",
+"Planche, muscle-up e skills avançadas": "Planche, muscle-up and advanced skills",
+"Força relativa e controle corporal": "Relative strength and body control",
+"Progressão do básico ao avançado": "Progression from basic to advanced",
+"Acompanhamento técnico especializado": "Specialized technical coaching",
+"Agendar aula de Calistenia": "Book a calisthenics class",
+"Olá! Gostaria de agendar uma aula experimental de Calistenia na ANIMA.": "Hi! I would like to book a calisthenics trial class at ANIMA.",
+"Treino na barra fixa do parque de calistenia da ANIMA, com o professor acompanhando": "Training on the pull-up bar in the ANIMA calisthenics park, with the coach alongside",
+"Personal trainer": "Personal trainer",
+"Personal Trainer": "Personal Trainer",
+"Treino individualizado com metas claras.": "Individual training with clear goals.",
+"Treino personalizado com metas claras, técnica segura e acompanhamento contínuo para resultados reais.": "Personalized training with clear goals, safe technique and ongoing coaching for real results.",
+"Avaliação física e plano sob medida": "Fitness assessment and tailored plan",
+"Correção técnica em tempo real": "Real-time technique correction",
+"Periodização e evolução de cargas": "Periodization and load progression",
+"Integração com artes marciais e calistenia": "Integration with martial arts and calisthenics",
+"Sessões individuais ou em dupla": "One-on-one or partner sessions",
+"Agendar sessão com personal": "Book a personal training session",
+"Olá! Gostaria de agendar uma sessão com Personal Trainer na ANIMA.": "Hi! I would like to book a Personal Trainer session at ANIMA.",
+"Treino funcional na ANIMA, com trenó de carga na pista e kettlebell ao fundo": "Functional training at ANIMA, with a weighted sled on the track and kettlebells behind",
+"Recovery": "Recovery",
+"Terapia integrativa": "Integrative therapy",
+"Recuperação muscular e relaxamento depois do treino.": "Muscle recovery and relaxation after training.",
+"Sauna e banho de gelo para recuperação muscular, relaxamento e performance pós-treino.": "Sauna and ice bath for muscle recovery, relaxation and post-workout performance.",
+"Banho de Gelo": "Ice Bath",
+"Crioterapia premium para recuperação muscular, redução de inflamação e performance pós-treino.": "Premium cryotherapy for muscle recovery, reduced inflammation and post-workout performance.",
+"Sauna": "Sauna",
+"Sauna seca e úmida para relaxamento profundo, detoxificação e longevidade.": "Dry and steam sauna for deep relaxation, detox and longevity.",
+"Banheiras de gelo premium": "Premium ice tubs",
+"Protocolos de imersão guiados": "Guided immersion protocols",
+"Cabine de madeira com controle térmico": "Wooden cabin with temperature control",
+"Terapia de contraste entre sauna e gelo": "Contrast therapy between sauna and ice",
+"Conhecer o recovery": "Discover recovery",
+"Olá! Gostaria de conhecer o Banho de Gelo na ANIMA.": "Hi! I would like to try the Ice Bath at ANIMA.",
+"Banheira de gelo da ANIMA sob o brasão iluminado, com toalhas ao lado e a sauna de vidro": "ANIMA ice tub under the lit crest, with towels beside it and the glass sauna",
+"Saúde integrativa": "Integrative health",
+"Corpo e mente": "Body and mind",
+"Cuidado com o corpo e a mente, em ambiente reservado.": "Care for body and mind, in a private setting.",
+"Massoterapia e acompanhamento psicológico dentro do clube, em ambiente reservado.": "Massage therapy and psychological support inside the club, in a private setting.",
+"Terapeuta": "Therapist",
+"Massoterapia e técnicas manuais para alívio de tensões, recuperação muscular e equilíbrio corporal.": "Massage therapy and manual techniques for tension relief, muscle recovery and body balance.",
+"Psicólogo": "Psychologist",
+"Acompanhamento psicológico para bem-estar emocional, performance atlética e qualidade de vida.": "Psychological support for emotional wellbeing, athletic performance and quality of life.",
+"Massagem desportiva e relaxante": "Sports and relaxing massage",
+"Liberação miofascial e pontos de tensão": "Myofascial release and trigger points",
+"Gestão de estresse e ansiedade": "Stress and anxiety management",
+"Performance mental no esporte": "Mental performance in sport",
+"Agendar sessão": "Book a session",
+"Olá! Gostaria de agendar uma sessão com Terapeuta na ANIMA.": "Hi! I would like to book a session with a Therapist at ANIMA.",
+"Sessão de massoterapia na ANIMA": "Massage therapy session at ANIMA",
+"Por que a ANIMA": "Why ANIMA",
+"Academia premium": "Premium club",
+"Oito razões para treinar aqui.": "Eight reasons to train here.",
+"Tudo o que uma academia premium entrega: oito razões pelas quais quem treina aqui não treina em outro lugar.": "Everything a premium club delivers: eight reasons why people who train here train nowhere else.",
+"Equipamentos de elite": "Elite equipment",
+"Technogym, Rogue e parque de calistenia para treinar com segurança, precisão e performance real.": "Technogym, Rogue and a calisthenics park to train with safety, precision and real performance.",
+"Especialistas em artes marciais, calistenia e condicionamento, do infantil ao competidor avançado.": "Specialists in martial arts, calisthenics and conditioning, from kids to advanced competitors.",
+"Treinos personalizados": "Personalized training",
+"Avaliação física e protocolos sob medida para evoluir com consistência e resultado mensurável.": "Fitness assessment and tailored protocols to progress consistently with measurable results.",
+"Ambiente climatizado": "Climate-controlled rooms",
+"Salas premium, confortáveis e silenciosas, pensadas para foco total em cada sessão de treino.": "Premium, comfortable and quiet rooms, designed for total focus in every session.",
+"Acompanhamento profissional": "Professional support",
+"Sauna, gelo e terapias integradas ao seu plano: evolução física e recovery no mesmo ecossistema.": "Sauna, ice and therapies built into your plan: physical progress and recovery in the same ecosystem.",
+"Estrutura completa": "Complete facilities",
+"Artes marciais, fitness, infantil e recovery reunidos em um clube, sem precisar de outro lugar.": "Martial arts, fitness, kids and recovery in one club, with no need to go anywhere else.",
+"Horários flexíveis": "Flexible hours",
+"Turmas e modalidades em diferentes faixas de horário para encaixar treino, família e rotina.": "Classes and programs at different times to fit training, family and routine.",
+"Comunidade motivadora": "Motivating community",
+"Disciplina, respeito e superação coletiva: um ambiente que impulsiona cada membro a ir além.": "Discipline, respect and shared growth: an environment that pushes every member further.",
+"Aberto de segunda a domingo, das 7h às 23h": "Open Monday to Sunday, 7 am to 11 pm",
+"Rua Enxovia, 394, Vila São Francisco": "Rua Enxovia, 394, Vila São Francisco",
+"Professor faixa preta orientando um aluno no tatame da ANIMA": "Black belt coach guiding a student on the ANIMA mat",
+"Pilates": "Pilates",
+"Força do centro do corpo, postura e mobilidade, no aparelho e no solo.": "Core strength, posture and mobility, on the reformer and on the mat.",
+"Pilates no reformer e no solo para fortalecer o centro do corpo, alinhar a postura e ganhar mobilidade, com a professora acompanhando de perto.": "Reformer and mat Pilates to strengthen your core, align your posture and gain mobility, with the instructor close by.",
+"Pilates no reformer": "Reformer Pilates",
+"Exercícios no aparelho, com resistência ajustável e correção individual de cada movimento.": "Exercises on the machine, with adjustable resistance and individual correction of every movement.",
+"Pilates solo": "Mat Pilates",
+"Aula no tatame com bola e acessórios, para controle, respiração e estabilidade.": "Mat class with ball and props, for control, breathing and stability.",
+"Fortalecimento do centro do corpo": "Core strengthening",
+"Postura, respiração e alinhamento": "Posture, breathing and alignment",
+"Mobilidade e consciência corporal": "Mobility and body awareness",
+"Complemento para as artes marciais e a calistenia": "A complement to martial arts and calisthenics",
+"Agendar aula de Pilates": "Book a Pilates class",
+"Olá! Gostaria de agendar uma aula experimental de Pilates na ANIMA.": "Hi! I would like to book a Pilates trial class at ANIMA.",
+"Aula de pilates no reformer na ANIMA, com a professora orientando a aluna": "Reformer Pilates class at ANIMA, with the instructor guiding a student",
+"Yoga": "Yoga",
+"Posturas, respiração e presença, com vista para o jardim.": "Poses, breathing and presence, with a garden view.",
+"Yoga em grupo no tatame, com vista para o jardim: posturas, respiração e concentração para equilibrar o corpo e a mente.": "Group yoga on the mat with a garden view: poses, breathing and focus to balance body and mind.",
+"Posturas de força e equilíbrio": "Strength and balance poses",
+"Respiração e concentração": "Breathing and focus",
+"Flexibilidade e mobilidade": "Flexibility and mobility",
+"Recuperação ativa entre os treinos": "Active recovery between workouts",
+"Prática em grupo": "Group practice",
+"Agendar aula de Yoga": "Book a Yoga class",
+"Olá! Gostaria de agendar uma aula experimental de Yoga na ANIMA.": "Hi! I would like to book a Yoga trial class at ANIMA.",
+"Aula de yoga na ANIMA, com os alunos na postura do guerreiro e o brasão iluminado ao fundo": "Yoga class at ANIMA, with students in warrior pose and the lit crest behind",
+"Técnica, controle e autodefesa no tatame premium.": "Technique, control and self-defense on a premium mat.",
+"Treino de jiu-jítsu no tatame com kimono ANIMA": "Jiu-jitsu training on the mat in an ANIMA kimono",
+"Treino híbrido": "Hybrid training",
+"Quedas, equilíbrio e força funcional com base olímpica.": "Throws, balance and functional strength with an Olympic foundation.",
+"Treino de judô adulto na ANIMA": "Adult judo training at ANIMA",
+"Potência, resistência e técnica de combate dinâmica.": "Power, endurance and dynamic fighting technique.",
+"Treino de kickboxing na ANIMA": "Kickboxing training at ANIMA",
+"Footwork, potência e confiança em cada combinação.": "Footwork, power and confidence in every combination.",
+"Treino de boxe na ANIMA": "Boxing training at ANIMA",
+"Técnicas práticas de proteção para situações reais do dia a dia.": "Practical protection techniques for real everyday situations.",
+"Aula de defesa pessoal na ANIMA": "Self-defense class at ANIMA",
+"Disciplina, coordenação e socialização com judô olímpico adaptado à infância.": "Discipline, coordination and social skills with Olympic judo adapted for children.",
+"Crianças treinando judô no tatame da ANIMA": "Kids training judo on the ANIMA mat",
+"Foco, respeito e autoconfiança com técnica marcial segura para crianças.": "Focus, respect and self-confidence with safe martial technique for kids.",
+"Crianças em aula de karatê na ANIMA": "Kids in a karate class at ANIMA",
+"Força, mobilidade e controle corporal com treinos de peso corporal.": "Strength, mobility and body control with bodyweight training.",
+"Treino de calistenia na ANIMA": "Calisthenics training at ANIMA",
+"Treino individualizado com metas claras, técnica segura e evolução contínua.": "Individual training with clear goals, safe technique and steady progress.",
+"Personal trainer na área de força da ANIMA": "Personal trainer in the ANIMA strength area",
+"Força do centro do corpo, postura e mobilidade, no reformer e no solo.": "Core strength, posture and mobility, on the reformer and on the mat.",
+"Aula de pilates solo no tatame da ANIMA, com bola": "Mat Pilates class on the ANIMA mat, with a ball",
+"Posturas, respiração e presença para equilibrar o corpo e a mente.": "Poses, breathing and presence to balance body and mind.",
+"Aula de yoga na ANIMA, na postura do guerreiro": "Yoga class at ANIMA, in warrior pose",
+"Sauna seca e úmida para relaxamento, detoxificação e longevidade.": "Dry and steam sauna for relaxation, detox and longevity.",
+"Sauna da ANIMA": "ANIMA sauna",
+"Crioterapia premium para recuperação muscular, imunidade e performance pós-treino.": "Premium cryotherapy for muscle recovery, immunity and post-workout performance.",
+"Banho de gelo para recuperação na ANIMA": "Recovery ice bath at ANIMA",
+"Terapia corporal": "Body therapy",
+"Massoterapia e técnicas manuais para alívio de tensões, recuperação e equilíbrio corporal.": "Massage therapy and manual techniques for tension relief, recovery and body balance.",
+"Ver ficha": "See details",
+"Fachada": "Facade",
+"Prédio de tijolo na esquina, com o brasão iluminado e a entrada de vidro para a recepção.": "Corner brick building, with the lit crest and the glass entrance to the reception.",
+"Fachada de tijolo da ANIMA na esquina, com o brasão iluminado, o nome Family Martial Arts Club e a porta de vidro da recepção": "ANIMA's corner brick facade, with the lit crest, the name Family Martial Arts Club and the glass reception door",
+"Boas-vindas": "Welcome",
+"Recepção": "Reception",
+"A entrada do clube, onde começa a aula experimental: condição especial e agendamento pelo WhatsApp.": "The club entrance, where your trial class begins: special offer and booking on WhatsApp.",
+"Entrada da ANIMA com nichos para os tênis, tatame, sacos de pancada e o balcão da recepção": "ANIMA entrance with shoe cubbies, mat, heavy bags and the reception desk",
+"Artes marciais e Yoga": "Martial arts and Yoga",
+"Tatame": "Mat",
+"Onde acontecem Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal, com graduação por faixa, e também as aulas de Yoga.": "Home to Jiu-Jitsu, Judo, Kickboxing and Self-Defense with belt ranking, and also the Yoga classes.",
+"Tatame amplo da ANIMA com janelas para o jardim e o brasão iluminado na parede": "Spacious ANIMA mat with windows onto the garden and the lit crest on the wall",
+"Vista para o jardim": "Garden view",
+"Dojo": "Dojo",
+"Tatame com vista para o jardim, cercado por um corredor de madeira, para as artes marciais e as aulas de Yoga.": "A mat with a garden view, surrounded by a wooden walkway, for martial arts and Yoga classes.",
+"Dojo da ANIMA visto do corredor de madeira, com guarda-corpo, janelas para o jardim e o brasão na parede": "ANIMA dojo seen from the wooden walkway, with a railing, windows onto the garden and the crest on the wall",
+"Acompanhamento": "Guidance",
+"Mentoria": "Mentoring",
+"Acompanhamento próximo, do infantil ao competidor avançado, num espaço reservado com vista para o tatame.": "Close guidance, from kids to advanced competitors, in a private space overlooking the mat.",
+"Sala de conversa da ANIMA com duas poltronas e vista para o tatame pelo vidro": "ANIMA meeting room with two armchairs and a view of the mat through the glass",
+"Masculino e feminino": "Men and women",
+"Ringue e sacos de pancada para o treino técnico e o condicionamento.": "Ring and heavy bags for technical training and conditioning.",
+"Área de boxe da ANIMA com ringue, sacos de pancada e o brasão iluminado": "ANIMA boxing area with a ring, heavy bags and the lit crest",
+"Área de força": "Strength area",
+"Racks, anilhas, halteres e bancos para o treino de força.": "Racks, plates, dumbbells and benches for strength training.",
+"Área de força da ANIMA com racks, anilhas, halteres, bancos e o brasão na parede de tijolo": "ANIMA strength area with racks, plates, dumbbells, benches and the crest on the brick wall",
+"Parque de calistenia": "Calisthenics park",
+"Barra fixa, paralelas e anéis olímpicos dentro do clube.": "Pull-up bar, parallel bars and Olympic rings inside the club.",
+"Parque de calistenia da ANIMA com estrutura de barras, anéis, paralelas e kettlebells": "ANIMA calisthenics park with bar rig, rings, parallel bars and kettlebells",
+"Estúdio": "Studio",
+"Reformers de madeira, parede de tijolo e vista para o jardim, para treinar postura, força e mobilidade.": "Wooden reformers, a brick wall and a garden view, to train posture, strength and mobility.",
+"Estúdio de Pilates da ANIMA com reformers de madeira, o brasão na parede de tijolo e janelas para o jardim": "ANIMA Pilates studio with wooden reformers, the crest on the brick wall and windows onto the garden",
+"Espaço infantil": "Kids area",
+"Balanços suspensos, rede sensorial e parede de escalada infantil.": "Suspended swings, a sensory net and a kids climbing wall.",
+"Espaço infantil da ANIMA com balanços suspensos, parede de escalada e peças de equilíbrio": "ANIMA kids area with suspended swings, a climbing wall and balance pieces",
+"Pós-treino": "Post-workout",
+"Sauna, banho de gelo e sala de recovery para depois do treino.": "Sauna, ice bath and recovery room for after training.",
+"Recovery da ANIMA com sauna de vidro e duas banheiras de gelo": "ANIMA recovery with a glass sauna and two ice tubs",
+"Mezanino": "Mezzanine",
+"Do mezanino, a vista do tatame: disciplina, respeito e superação coletiva.": "From the mezzanine, a view of the mat: discipline, respect and shared growth.",
+"Vista do mezanino da ANIMA para o tatame, com banco de madeira e guarda-corpo": "View from the ANIMA mezzanine over the mat, with a wooden bench and railing",
+"Olá! Tenho interesse no plano INITIUM da ANIMA.": "Hi! I am interested in the ANIMA INITIUM plan.",
+"Olá! Quero começar no plano VIRTUS da ANIMA.": "Hi! I want to start on the ANIMA VIRTUS plan.",
+"Olá! Quero o plano APEX da ANIMA.": "Hi! I want the ANIMA APEX plan.",
+"Olá! Quero reservar um day use na ANIMA.": "Hi! I would like to book a day use at ANIMA.",
+"Olá! Quero o Plano Família da ANIMA.": "Hi! I want the ANIMA Family Plan.",
+"Olá! Quero consultar as bolsas da ANIMA.": "Hi! I would like to ask about ANIMA scholarships.",
+"Olá! Quero ser avisado da inauguração de uma unidade ANIMA.": "Hi! I would like to hear about the opening of an ANIMA location.",
+"Olá! Tenho interesse em ser parceiro da ANIMA.": "Hi! I am interested in partnering with ANIMA.",
+"Olá! Tenho uma dúvida sobre a ANIMA.": "Hi! I have a question about ANIMA.",
+"Ver ": "See ",
+"a cada 3 meses": "every 3 months",
+"por ano": "per year",
+"Andamento da inauguração": "Opening progress",
+"Unidades conectadas:": "Connected locations:",
+"Página ": "Page ",
+" de ": " of ",
+"Não foi possível mostrar o memorial aqui.": "The memorandum could not be shown here.",
+"Abrir o arquivo": "Open the file",
+"R$ 1.500": "R$ 1,500",
+"Português": "Português",
+"English": "English",
+"Catálogo institucional": "Institutional catalog",
+"Abrir o catálogo institucional (PDF)": "Open the institutional catalog (PDF)"
+};
+function tr(s){ return LANG === 'en' && typeof s === 'string' && Object.prototype.hasOwnProperty.call(EN, s) ? EN[s] : s; }
+(function(){
+  var doc = document.documentElement; doc.lang = LANG === 'en' ? 'en' : 'pt-BR';
+  /* bandeiras: a escolhida fica acesa; trocar recarrega a página no outro idioma, na mesma altura da rolagem */
+  [].forEach.call(document.querySelectorAll('[data-lang]'), function(b){
+    var l = b.getAttribute('data-lang'); b.setAttribute('aria-pressed', l === LANG ? 'true' : 'false');
+    b.addEventListener('click', function(){
+      if (l === LANG) return;
+      try { localStorage.setItem('anima-lang', l); } catch (e){}
+      try { sessionStorage.setItem('anima-y', String(window.scrollY)); } catch (e){}
+      try { history.replaceState(null, '', '#' + l); } catch (e){ location.hash = l; }
+      location.reload();
+    });
+  });
+  try { var y = sessionStorage.getItem('anima-y'); if (y != null){ sessionStorage.removeItem('anima-y'); window.addEventListener('load', function(){ window.scrollTo(0, +y); }); } } catch (e){}
+  if (LANG !== 'en') return;
+  var core = /\S[\s\S]*\S|\S/;
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n, list = [];
+  while ((n = w.nextNode())){ var p = n.parentNode && n.parentNode.nodeName; if (p !== 'SCRIPT' && p !== 'STYLE') list.push(n); }
+  list.forEach(function(t){ var k = t.nodeValue.replace(/\s+/g, ' ').trim(); if (k && Object.prototype.hasOwnProperty.call(EN, k)){ var v = EN[k]; t.nodeValue = t.nodeValue.replace(core, function(){ return v; }); } });
+  var at = ['alt', 'aria-label', 'title', 'placeholder', 'aria-roledescription', 'data-pill'];
+  [].forEach.call(document.body.querySelectorAll('*'), function(el){
+    at.forEach(function(a){ var v = el.getAttribute(a); if (v && Object.prototype.hasOwnProperty.call(EN, v)) el.setAttribute(a, EN[v]); });
+    var h = el.getAttribute('href');
+    if (h && h.indexOf('wa.me/') > -1 && h.indexOf('text=') > -1){
+      var i = h.indexOf('text=') + 5, msg = decodeURIComponent(h.slice(i));
+      if (Object.prototype.hasOwnProperty.call(EN, msg)) el.setAttribute('href', h.slice(0, i) + encodeURIComponent(EN[msg]));
+    }
+  });
+})();
 (function(){
 'use strict';
 var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1744,51 +2310,51 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   var orb = document.getElementById('oferece'); if (!orb) return;
   var WA = 'https://wa.me/5511943870655?text=';
   var T = [
-    {id: 'tatame', n: 'Artes marciais', k: 'Masculino & feminino', s: 'Graduação por faixa, do iniciante ao avançado.',
-      lead: 'Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal no tatame, com graduação por faixa e progressão para todos os níveis.',
-      list: [['Jiu-Jítsu', 'Alavancas, quedas e controle no solo para autodefesa e performance no tatame.'], ['Judô', 'Quedas, equilíbrio e força funcional com base olímpica para adultos e jovens.'], ['Kickboxing', 'Potência, resistência e técnica de combate dinâmica integrada ao treino híbrido.'], ['Defesa Pessoal', 'Técnicas práticas de proteção, prevenção e reação para situações reais do dia a dia.']],
-      pts: [], cta: 'Agendar aula experimental', msg: 'Olá! Quero agendar minha aula experimental na ANIMA.', alt: 'Turma de jiu-jítsu treinando em duplas no tatame da ANIMA, com o brasão iluminado na parede', v: 2},
-    {id: 'boxe-luvas', n: 'Boxe', k: 'Masculino & feminino', s: 'Força, agilidade e confiança em cada treino.',
-      lead: 'Footwork, defesa e combinações de socos para força, agilidade e confiança.', list: [],
-      pts: ['Footwork e defesa avançada', 'Trabalho no saco e mitts', 'Sparring técnico supervisionado', 'Condicionamento explosivo', 'Turmas para todos os níveis'],
-      cta: 'Agendar aula de Boxe', msg: 'Olá! Gostaria de agendar uma aula experimental de Boxe na ANIMA.', alt: 'Treino de boxe no ringue da ANIMA, com o professor segurando a manopla', v: 2},
-    {id: 'espaco-infantil', n: 'Programa infantil', k: 'De 4 a 12 anos', s: 'Turmas reduzidas e supervisionadas, com espaço próprio no clube.',
-      lead: 'Judô Kids e Karatê em turmas reduzidas e supervisionadas, mais o espaço infantil do clube.',
-      list: [['Judô Kids', 'Judô olímpico adaptado à infância, com foco em disciplina, coordenação, respeito e diversão segura.'], ['Karatê', 'Karatê para crianças com técnica progressiva, foco, respeito e desenvolvimento emocional.']],
-      pts: ['Balanços suspensos, rede sensorial e plataformas de movimento', 'Parede de escalada infantil e circuito motor completo', 'Piso emborrachado, obstáculos e estações de equilíbrio', 'Estímulo à coordenação, foco, socialização e autoconfiança'],
-      cta: 'Agendar aula infantil', msg: 'Olá! Gostaria de agendar uma aula experimental de Judô Kids na ANIMA.', alt: 'Espaço infantil da ANIMA'},
-    {id: 'calistenia-parque', n: 'Calistenia', k: 'Corpo & mente', s: 'Treino com o peso do corpo, no parque de calistenia do clube.',
-      lead: 'Força, mobilidade e controle corporal com treinos de peso corporal e progressões técnicas.', list: [],
-      pts: ['Barra fixa, paralelas e anéis olímpicos', 'Planche, muscle-up e skills avançadas', 'Força relativa e controle corporal', 'Progressão do básico ao avançado', 'Acompanhamento técnico especializado'],
-      cta: 'Agendar aula de Calistenia', msg: 'Olá! Gostaria de agendar uma aula experimental de Calistenia na ANIMA.', alt: 'Treino na barra fixa do parque de calistenia da ANIMA, com o professor acompanhando', v: 2},
-    {id: 'musculacao', n: 'Personal trainer', k: 'Performance', s: 'Treino individualizado com metas claras.',
-      lead: 'Treino personalizado com metas claras, técnica segura e acompanhamento contínuo para resultados reais.', list: [],
-      pts: ['Avaliação física e plano sob medida', 'Correção técnica em tempo real', 'Periodização e evolução de cargas', 'Integração com artes marciais e calistenia', 'Sessões individuais ou em dupla'],
-      cta: 'Agendar sessão com personal', msg: 'Olá! Gostaria de agendar uma sessão com Personal Trainer na ANIMA.', alt: 'Treino funcional na ANIMA, com trenó de carga na pista e kettlebell ao fundo', v: 2},
-    {id: 'recovery', n: 'Recovery', k: 'Terapia integrativa', s: 'Recuperação muscular e relaxamento depois do treino.',
-      lead: 'Sauna e banho de gelo para recuperação muscular, relaxamento e performance pós-treino.',
-      list: [['Banho de Gelo', 'Crioterapia premium para recuperação muscular, redução de inflamação e performance pós-treino.'], ['Sauna', 'Sauna seca e úmida para relaxamento profundo, detoxificação e longevidade.']],
-      pts: ['Banheiras de gelo premium', 'Protocolos de imersão guiados', 'Cabine de madeira com controle térmico', 'Terapia de contraste entre sauna e gelo'],
-      cta: 'Conhecer o recovery', msg: 'Olá! Gostaria de conhecer o Banho de Gelo na ANIMA.', alt: 'Banheira de gelo da ANIMA sob o brasão iluminado, com toalhas ao lado e a sauna de vidro', v: 3},
-    {id: 'terapeuta', n: 'Saúde integrativa', k: 'Corpo e mente', s: 'Cuidado com o corpo e a mente, em ambiente reservado.',
-      lead: 'Massoterapia e acompanhamento psicológico dentro do clube, em ambiente reservado.',
-      list: [['Terapeuta', 'Massoterapia e técnicas manuais para alívio de tensões, recuperação muscular e equilíbrio corporal.'], ['Psicólogo', 'Acompanhamento psicológico para bem-estar emocional, performance atlética e qualidade de vida.']],
-      pts: ['Massagem desportiva e relaxante', 'Liberação miofascial e pontos de tensão', 'Gestão de estresse e ansiedade', 'Performance mental no esporte'],
-      cta: 'Agendar sessão', msg: 'Olá! Gostaria de agendar uma sessão com Terapeuta na ANIMA.', alt: 'Sessão de massoterapia na ANIMA'},
-    {id: 'dojo', n: 'Por que a ANIMA', k: 'Academia premium', s: 'Oito razões para treinar aqui.',
-      lead: 'Tudo o que uma academia premium entrega: oito razões pelas quais quem treina aqui não treina em outro lugar.',
-      list: [['Equipamentos de elite', 'Technogym, Rogue e parque de calistenia para treinar com segurança, precisão e performance real.'], ['Professores certificados', 'Especialistas em artes marciais, calistenia e condicionamento, do infantil ao competidor avançado.'], ['Treinos personalizados', 'Avaliação física e protocolos sob medida para evoluir com consistência e resultado mensurável.'], ['Ambiente climatizado', 'Salas premium, confortáveis e silenciosas, pensadas para foco total em cada sessão de treino.'], ['Acompanhamento profissional', 'Sauna, gelo e terapias integradas ao seu plano: evolução física e recovery no mesmo ecossistema.'], ['Estrutura completa', 'Artes marciais, fitness, infantil e recovery reunidos em um clube, sem precisar de outro lugar.'], ['Horários flexíveis', 'Turmas e modalidades em diferentes faixas de horário para encaixar treino, família e rotina.'], ['Comunidade motivadora', 'Disciplina, respeito e superação coletiva: um ambiente que impulsiona cada membro a ir além.']],
-      pts: ['Aberto de segunda a domingo, das 7h às 23h', 'Rua Enxovia, 394, Vila São Francisco'],
-      cta: 'Agendar aula experimental', msg: 'Olá! Quero agendar minha aula experimental na ANIMA.', alt: 'Professor faixa preta orientando um aluno no tatame da ANIMA', v: 2},
-    {id: 'pilates', n: 'Pilates', k: 'Corpo & mente', s: 'Força do centro do corpo, postura e mobilidade, no aparelho e no solo.',
-      lead: 'Pilates no reformer e no solo para fortalecer o centro do corpo, alinhar a postura e ganhar mobilidade, com a professora acompanhando de perto.',
-      list: [['Pilates no reformer', 'Exercícios no aparelho, com resistência ajustável e correção individual de cada movimento.'], ['Pilates solo', 'Aula no tatame com bola e acessórios, para controle, respiração e estabilidade.']],
-      pts: ['Fortalecimento do centro do corpo', 'Postura, respiração e alinhamento', 'Mobilidade e consciência corporal', 'Complemento para as artes marciais e a calistenia'],
-      cta: 'Agendar aula de Pilates', msg: 'Olá! Gostaria de agendar uma aula experimental de Pilates na ANIMA.', alt: 'Aula de pilates no reformer na ANIMA, com a professora orientando a aluna', v: 2},
-    {id: 'yoga', n: 'Yoga', k: 'Corpo & mente', s: 'Posturas, respiração e presença, com vista para o jardim.',
-      lead: 'Yoga em grupo no tatame, com vista para o jardim: posturas, respiração e concentração para equilibrar o corpo e a mente.', list: [],
-      pts: ['Posturas de força e equilíbrio', 'Respiração e concentração', 'Flexibilidade e mobilidade', 'Recuperação ativa entre os treinos', 'Prática em grupo'],
-      cta: 'Agendar aula de Yoga', msg: 'Olá! Gostaria de agendar uma aula experimental de Yoga na ANIMA.', alt: 'Aula de yoga na ANIMA, com os alunos na postura do guerreiro e o brasão iluminado ao fundo', v: 2}
+    {id: 'tatame', n: tr('Artes marciais'), k: tr('Masculino & feminino'), s: tr('Graduação por faixa, do iniciante ao avançado.'),
+      lead: tr('Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal no tatame, com graduação por faixa e progressão para todos os níveis.'),
+      list: [[tr('Jiu-Jítsu'), tr('Alavancas, quedas e controle no solo para autodefesa e performance no tatame.')], [tr('Judô'), tr('Quedas, equilíbrio e força funcional com base olímpica para adultos e jovens.')], ['Kickboxing', tr('Potência, resistência e técnica de combate dinâmica integrada ao treino híbrido.')], [tr('Defesa Pessoal'), tr('Técnicas práticas de proteção, prevenção e reação para situações reais do dia a dia.')]],
+      pts: [], cta: tr('Agendar aula experimental'), msg: tr('Olá! Quero agendar minha aula experimental na ANIMA.'), alt: tr('Turma de jiu-jítsu treinando em duplas no tatame da ANIMA, com o brasão iluminado na parede'), v: 2},
+    {id: 'boxe-luvas', n: tr('Boxe'), k: tr('Masculino & feminino'), s: tr('Força, agilidade e confiança em cada treino.'),
+      lead: tr('Footwork, defesa e combinações de socos para força, agilidade e confiança.'), list: [],
+      pts: [tr('Footwork e defesa avançada'), tr('Trabalho no saco e mitts'), tr('Sparring técnico supervisionado'), tr('Condicionamento explosivo'), tr('Turmas para todos os níveis')],
+      cta: tr('Agendar aula de Boxe'), msg: tr('Olá! Gostaria de agendar uma aula experimental de Boxe na ANIMA.'), alt: tr('Treino de boxe no ringue da ANIMA, com o professor segurando a manopla'), v: 2},
+    {id: 'espaco-infantil', n: tr('Programa infantil'), k: tr('De 4 a 12 anos'), s: tr('Turmas reduzidas e supervisionadas, com espaço próprio no clube.'),
+      lead: tr('Judô Kids e Karatê em turmas reduzidas e supervisionadas, mais o espaço infantil do clube.'),
+      list: [[tr('Judô Kids'), tr('Judô olímpico adaptado à infância, com foco em disciplina, coordenação, respeito e diversão segura.')], [tr('Karatê'), tr('Karatê para crianças com técnica progressiva, foco, respeito e desenvolvimento emocional.')]],
+      pts: [tr('Balanços suspensos, rede sensorial e plataformas de movimento'), tr('Parede de escalada infantil e circuito motor completo'), tr('Piso emborrachado, obstáculos e estações de equilíbrio'), tr('Estímulo à coordenação, foco, socialização e autoconfiança')],
+      cta: tr('Agendar aula infantil'), msg: tr('Olá! Gostaria de agendar uma aula experimental de Judô Kids na ANIMA.'), alt: tr('Espaço infantil da ANIMA')},
+    {id: 'calistenia-parque', n: tr('Calistenia'), k: tr('Corpo & mente'), s: tr('Treino com o peso do corpo, no parque de calistenia do clube.'),
+      lead: tr('Força, mobilidade e controle corporal com treinos de peso corporal e progressões técnicas.'), list: [],
+      pts: [tr('Barra fixa, paralelas e anéis olímpicos'), tr('Planche, muscle-up e skills avançadas'), tr('Força relativa e controle corporal'), tr('Progressão do básico ao avançado'), tr('Acompanhamento técnico especializado')],
+      cta: tr('Agendar aula de Calistenia'), msg: tr('Olá! Gostaria de agendar uma aula experimental de Calistenia na ANIMA.'), alt: tr('Treino na barra fixa do parque de calistenia da ANIMA, com o professor acompanhando'), v: 2},
+    {id: 'musculacao', n: 'Personal trainer', k: 'Performance', s: tr('Treino individualizado com metas claras.'),
+      lead: tr('Treino personalizado com metas claras, técnica segura e acompanhamento contínuo para resultados reais.'), list: [],
+      pts: [tr('Avaliação física e plano sob medida'), tr('Correção técnica em tempo real'), tr('Periodização e evolução de cargas'), tr('Integração com artes marciais e calistenia'), tr('Sessões individuais ou em dupla')],
+      cta: tr('Agendar sessão com personal'), msg: tr('Olá! Gostaria de agendar uma sessão com Personal Trainer na ANIMA.'), alt: tr('Treino funcional na ANIMA, com trenó de carga na pista e kettlebell ao fundo'), v: 2},
+    {id: 'recovery', n: 'Recovery', k: tr('Terapia integrativa'), s: tr('Recuperação muscular e relaxamento depois do treino.'),
+      lead: tr('Sauna e banho de gelo para recuperação muscular, relaxamento e performance pós-treino.'),
+      list: [[tr('Banho de Gelo'), tr('Crioterapia premium para recuperação muscular, redução de inflamação e performance pós-treino.')], ['Sauna', tr('Sauna seca e úmida para relaxamento profundo, detoxificação e longevidade.')]],
+      pts: [tr('Banheiras de gelo premium'), tr('Protocolos de imersão guiados'), tr('Cabine de madeira com controle térmico'), tr('Terapia de contraste entre sauna e gelo')],
+      cta: tr('Conhecer o recovery'), msg: tr('Olá! Gostaria de conhecer o Banho de Gelo na ANIMA.'), alt: tr('Banheira de gelo da ANIMA sob o brasão iluminado, com toalhas ao lado e a sauna de vidro'), v: 3},
+    {id: 'terapeuta', n: tr('Saúde integrativa'), k: tr('Corpo e mente'), s: tr('Cuidado com o corpo e a mente, em ambiente reservado.'),
+      lead: tr('Massoterapia e acompanhamento psicológico dentro do clube, em ambiente reservado.'),
+      list: [[tr('Terapeuta'), tr('Massoterapia e técnicas manuais para alívio de tensões, recuperação muscular e equilíbrio corporal.')], [tr('Psicólogo'), tr('Acompanhamento psicológico para bem-estar emocional, performance atlética e qualidade de vida.')]],
+      pts: [tr('Massagem desportiva e relaxante'), tr('Liberação miofascial e pontos de tensão'), tr('Gestão de estresse e ansiedade'), tr('Performance mental no esporte')],
+      cta: tr('Agendar sessão'), msg: tr('Olá! Gostaria de agendar uma sessão com Terapeuta na ANIMA.'), alt: tr('Sessão de massoterapia na ANIMA')},
+    {id: 'dojo', n: tr('Por que a ANIMA'), k: tr('Academia premium'), s: tr('Oito razões para treinar aqui.'),
+      lead: tr('Tudo o que uma academia premium entrega: oito razões pelas quais quem treina aqui não treina em outro lugar.'),
+      list: [[tr('Equipamentos de elite'), tr('Technogym, Rogue e parque de calistenia para treinar com segurança, precisão e performance real.')], [tr('Professores certificados'), tr('Especialistas em artes marciais, calistenia e condicionamento, do infantil ao competidor avançado.')], [tr('Treinos personalizados'), tr('Avaliação física e protocolos sob medida para evoluir com consistência e resultado mensurável.')], [tr('Ambiente climatizado'), tr('Salas premium, confortáveis e silenciosas, pensadas para foco total em cada sessão de treino.')], [tr('Acompanhamento profissional'), tr('Sauna, gelo e terapias integradas ao seu plano: evolução física e recovery no mesmo ecossistema.')], [tr('Estrutura completa'), tr('Artes marciais, fitness, infantil e recovery reunidos em um clube, sem precisar de outro lugar.')], [tr('Horários flexíveis'), tr('Turmas e modalidades em diferentes faixas de horário para encaixar treino, família e rotina.')], [tr('Comunidade motivadora'), tr('Disciplina, respeito e superação coletiva: um ambiente que impulsiona cada membro a ir além.')]],
+      pts: [tr('Aberto de segunda a domingo, das 7h às 23h'), 'Rua Enxovia, 394, Vila São Francisco'],
+      cta: tr('Agendar aula experimental'), msg: tr('Olá! Quero agendar minha aula experimental na ANIMA.'), alt: tr('Professor faixa preta orientando um aluno no tatame da ANIMA'), v: 2},
+    {id: 'pilates', n: 'Pilates', k: tr('Corpo & mente'), s: tr('Força do centro do corpo, postura e mobilidade, no aparelho e no solo.'),
+      lead: tr('Pilates no reformer e no solo para fortalecer o centro do corpo, alinhar a postura e ganhar mobilidade, com a professora acompanhando de perto.'),
+      list: [[tr('Pilates no reformer'), tr('Exercícios no aparelho, com resistência ajustável e correção individual de cada movimento.')], [tr('Pilates solo'), tr('Aula no tatame com bola e acessórios, para controle, respiração e estabilidade.')]],
+      pts: [tr('Fortalecimento do centro do corpo'), tr('Postura, respiração e alinhamento'), tr('Mobilidade e consciência corporal'), tr('Complemento para as artes marciais e a calistenia')],
+      cta: tr('Agendar aula de Pilates'), msg: tr('Olá! Gostaria de agendar uma aula experimental de Pilates na ANIMA.'), alt: tr('Aula de pilates no reformer na ANIMA, com a professora orientando a aluna'), v: 2},
+    {id: 'yoga', n: 'Yoga', k: tr('Corpo & mente'), s: tr('Posturas, respiração e presença, com vista para o jardim.'),
+      lead: tr('Yoga em grupo no tatame, com vista para o jardim: posturas, respiração e concentração para equilibrar o corpo e a mente.'), list: [],
+      pts: [tr('Posturas de força e equilíbrio'), tr('Respiração e concentração'), tr('Flexibilidade e mobilidade'), tr('Recuperação ativa entre os treinos'), tr('Prática em grupo')],
+      cta: tr('Agendar aula de Yoga'), msg: tr('Olá! Gostaria de agendar uma aula experimental de Yoga na ANIMA.'), alt: tr('Aula de yoga na ANIMA, com os alunos na postura do guerreiro e o brasão iluminado ao fundo'), v: 2}
   ];
   var stage = document.getElementById('stage'), ring = document.getElementById('ring'), rk = {tick: function(){}, nudge: function(){}};
   var now = document.getElementById('now'), inc = document.getElementById('inc'), incL = document.getElementById('incL'), N = T.length, STEP = 360 / N, tiles = [];
@@ -1796,7 +2362,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   T.forEach(function(it, i){
     var tile = document.createElement('div'); tile.className = 'tile'; tile.style.setProperty('--a', (i * STEP) + 'deg'); tile.style.setProperty('--i', i);
     var inner = '<img src="assets/' + (it.v ? 'c' + it.v + '-' : 'c-') + it.id + '.jpg" alt="" width="240" height="240" draggable="false"><small>' + esc(it.k) + '</small><b>' + esc(it.n) + '</b>';
-    var front = document.createElement('button'); front.type = 'button'; front.className = 'face'; front.setAttribute('aria-label', 'Abrir ficha: ' + it.n); front.innerHTML = inner;
+    var front = document.createElement('button'); front.type = 'button'; front.className = 'face'; front.setAttribute('aria-label', tr('Abrir ficha: ') + it.n); front.innerHTML = inner;
     var back = document.createElement('div'); back.className = 'face back'; back.setAttribute('aria-hidden', 'true'); back.innerHTML = inner;
     front.addEventListener('click', function(e){ if (dragged){ e.preventDefault(); return; } openF(i, front); });
     front.addEventListener('focus', function(){ if (front.matches(':focus-visible')) snapTo(i); });
@@ -2067,20 +2633,20 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
 
   /* id da foto, nome, categoria, frase e o tema cuja ficha abre */
   var M = [
-    ['jiu-jitsu', 'Jiu-Jítsu', 'Masculino & feminino', 'Técnica, controle e autodefesa no tatame premium.', 0, 'Treino de jiu-jítsu no tatame com kimono ANIMA'],
-    ['judo', 'Judô', 'Treino híbrido', 'Quedas, equilíbrio e força funcional com base olímpica.', 0, 'Treino de judô adulto na ANIMA'],
-    ['kickboxing', 'Kickboxing', 'Treino híbrido', 'Potência, resistência e técnica de combate dinâmica.', 0, 'Treino de kickboxing na ANIMA'],
-    ['boxe', 'Boxe', 'Masculino & feminino', 'Footwork, potência e confiança em cada combinação.', 1, 'Treino de boxe na ANIMA'],
-    ['defesa-pessoal', 'Defesa Pessoal', 'Masculino & feminino', 'Técnicas práticas de proteção para situações reais do dia a dia.', 0, 'Aula de defesa pessoal na ANIMA'],
-    ['judo-kids', 'Judô Kids', 'Programa infantil', 'Disciplina, coordenação e socialização com judô olímpico adaptado à infância.', 2, 'Crianças treinando judô no tatame da ANIMA'],
-    ['karate', 'Karatê', 'Programa infantil', 'Foco, respeito e autoconfiança com técnica marcial segura para crianças.', 2, 'Crianças em aula de karatê na ANIMA'],
-    ['calistenia', 'Calistenia', 'Corpo & mente', 'Força, mobilidade e controle corporal com treinos de peso corporal.', 3, 'Treino de calistenia na ANIMA'],
-    ['personal', 'Personal Trainer', 'Performance', 'Treino individualizado com metas claras, técnica segura e evolução contínua.', 4, 'Personal trainer na área de força da ANIMA'],
-    ['pilates', 'Pilates', 'Corpo & mente', 'Força do centro do corpo, postura e mobilidade, no reformer e no solo.', 8, 'Aula de pilates solo no tatame da ANIMA, com bola'],
-    ['yoga', 'Yoga', 'Corpo & mente', 'Posturas, respiração e presença para equilibrar o corpo e a mente.', 9, 'Aula de yoga na ANIMA, na postura do guerreiro'],
-    ['sauna', 'Sauna', 'Terapia integrativa', 'Sauna seca e úmida para relaxamento, detoxificação e longevidade.', 5, 'Sauna da ANIMA'],
-    ['banho-gelo', 'Banho de Gelo', 'Terapia integrativa', 'Crioterapia premium para recuperação muscular, imunidade e performance pós-treino.', 5, 'Banho de gelo para recuperação na ANIMA'],
-    ['terapeuta', 'Terapeuta', 'Terapia corporal', 'Massoterapia e técnicas manuais para alívio de tensões, recuperação e equilíbrio corporal.', 6, 'Sessão de massoterapia na ANIMA']
+    ['jiu-jitsu', tr('Jiu-Jítsu'), tr('Masculino & feminino'), tr('Técnica, controle e autodefesa no tatame premium.'), 0, tr('Treino de jiu-jítsu no tatame com kimono ANIMA')],
+    ['judo', tr('Judô'), tr('Treino híbrido'), tr('Quedas, equilíbrio e força funcional com base olímpica.'), 0, tr('Treino de judô adulto na ANIMA')],
+    ['kickboxing', 'Kickboxing', tr('Treino híbrido'), tr('Potência, resistência e técnica de combate dinâmica.'), 0, tr('Treino de kickboxing na ANIMA')],
+    ['boxe', tr('Boxe'), tr('Masculino & feminino'), tr('Footwork, potência e confiança em cada combinação.'), 1, tr('Treino de boxe na ANIMA')],
+    ['defesa-pessoal', tr('Defesa Pessoal'), tr('Masculino & feminino'), tr('Técnicas práticas de proteção para situações reais do dia a dia.'), 0, tr('Aula de defesa pessoal na ANIMA')],
+    ['judo-kids', tr('Judô Kids'), tr('Programa infantil'), tr('Disciplina, coordenação e socialização com judô olímpico adaptado à infância.'), 2, tr('Crianças treinando judô no tatame da ANIMA')],
+    ['karate', tr('Karatê'), tr('Programa infantil'), tr('Foco, respeito e autoconfiança com técnica marcial segura para crianças.'), 2, tr('Crianças em aula de karatê na ANIMA')],
+    ['calistenia', tr('Calistenia'), tr('Corpo & mente'), tr('Força, mobilidade e controle corporal com treinos de peso corporal.'), 3, tr('Treino de calistenia na ANIMA')],
+    ['personal', 'Personal Trainer', 'Performance', tr('Treino individualizado com metas claras, técnica segura e evolução contínua.'), 4, tr('Personal trainer na área de força da ANIMA')],
+    ['pilates', 'Pilates', tr('Corpo & mente'), tr('Força do centro do corpo, postura e mobilidade, no reformer e no solo.'), 8, tr('Aula de pilates solo no tatame da ANIMA, com bola')],
+    ['yoga', 'Yoga', tr('Corpo & mente'), tr('Posturas, respiração e presença para equilibrar o corpo e a mente.'), 9, tr('Aula de yoga na ANIMA, na postura do guerreiro')],
+    ['sauna', 'Sauna', tr('Terapia integrativa'), tr('Sauna seca e úmida para relaxamento, detoxificação e longevidade.'), 5, tr('Sauna da ANIMA')],
+    ['banho-gelo', tr('Banho de Gelo'), tr('Terapia integrativa'), tr('Crioterapia premium para recuperação muscular, imunidade e performance pós-treino.'), 5, tr('Banho de gelo para recuperação na ANIMA')],
+    ['terapeuta', tr('Terapeuta'), tr('Terapia corporal'), tr('Massoterapia e técnicas manuais para alívio de tensões, recuperação e equilíbrio corporal.'), 6, tr('Sessão de massoterapia na ANIMA')]
   ];
   var SPEED = [.6, 1.3, .9, 1.5, .7, 1.1], slots = [], on = -1;
   function set(i){
@@ -2090,7 +2656,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   }
   M.forEach(function(it, i){
     var el = document.createElement('div'), left = i % 2 === 1, sp = SPEED[i % 6]; el.className = 'fslot ' + (left ? 'is-l' : 'is-r');
-    el.innerHTML = '<button class="fcard" type="button" data-pill="Ver ficha" aria-label="Abrir ficha: ' + esc(it[1]) + '"><img src="assets/fl-' + it[0] + '.jpg" alt="' + esc(it[5]) + '" width="600" height="800" loading="lazy" draggable="false"><small>' + esc(it[2]) + '</small><b>' + esc(it[1]) + '</b></button>';
+    el.innerHTML = '<button class="fcard" type="button" data-pill="' + tr('Ver ficha') + '" aria-label="' + tr('Abrir ficha: ') + esc(it[1]) + '"><img src="assets/fl-' + it[0] + '.jpg" alt="' + esc(it[5]) + '" width="600" height="800" loading="lazy" draggable="false"><small>' + esc(it[2]) + '</small><b>' + esc(it[1]) + '</b></button>';
     var btn = el.firstChild; btn.addEventListener('click', function(){ open(it[4], btn); });
     fl.appendChild(el); var s = {el: el, t: 0, b: 0, act: false}; slots.push(s);
     /* cada cartão anda numa velocidade e gira um pouco enquanto atravessa a tela */
@@ -2116,18 +2682,18 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   var sec = document.getElementById('espacos'), panel = document.getElementById('evPanel'); if (!sec || !panel) return;
   /* foto, chamada, nome, frase, tema da ficha, descrição da foto, largura e altura da foto, prefixo do arquivo e temas extras da ficha */
   var S = [
-    ['fachada', 'Rua Enxovia, 394', 'Fachada', 'Prédio de tijolo na esquina, com o brasão iluminado e a entrada de vidro para a recepção.', 7, 'Fachada de tijolo da ANIMA na esquina, com o brasão iluminado, o nome Family Martial Arts Club e a porta de vidro da recepção', 1448, 1086, 'ev3'],
-    ['recepcao', 'Boas-vindas', 'Recepção', 'A entrada do clube, onde começa a aula experimental: condição especial e agendamento pelo WhatsApp.', 7, 'Entrada da ANIMA com nichos para os tênis, tatame, sacos de pancada e o balcão da recepção', 1536, 1024, 'ev2'],
-    ['tatame', 'Artes marciais e Yoga', 'Tatame', 'Onde acontecem Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal, com graduação por faixa, e também as aulas de Yoga.', 0, 'Tatame amplo da ANIMA com janelas para o jardim e o brasão iluminado na parede', 1536, 1024, 'ev2', [9]],
-    ['dojo', 'Vista para o jardim', 'Dojo', 'Tatame com vista para o jardim, cercado por um corredor de madeira, para as artes marciais e as aulas de Yoga.', 0, 'Dojo da ANIMA visto do corredor de madeira, com guarda-corpo, janelas para o jardim e o brasão na parede', 1536, 1024, 'ev2', [9]],
-    ['mentoria', 'Acompanhamento', 'Mentoria', 'Acompanhamento próximo, do infantil ao competidor avançado, num espaço reservado com vista para o tatame.', 0, 'Sala de conversa da ANIMA com duas poltronas e vista para o tatame pelo vidro', 1536, 1024, 'ev2'],
-    ['boxe-luvas', 'Masculino e feminino', 'Boxe', 'Ringue e sacos de pancada para o treino técnico e o condicionamento.', 1, 'Área de boxe da ANIMA com ringue, sacos de pancada e o brasão iluminado', 1536, 1024, 'ev2'],
-    ['musculacao', 'Personal trainer', 'Área de força', 'Racks, anilhas, halteres e bancos para o treino de força.', 4, 'Área de força da ANIMA com racks, anilhas, halteres, bancos e o brasão na parede de tijolo', 1536, 1024, 'ev2'],
-    ['calistenia-parque', 'Corpo & mente', 'Parque de calistenia', 'Barra fixa, paralelas e anéis olímpicos dentro do clube.', 3, 'Parque de calistenia da ANIMA com estrutura de barras, anéis, paralelas e kettlebells', 1536, 1024, 'ev2'],
-    ['pilates', 'Estúdio', 'Pilates', 'Reformers de madeira, parede de tijolo e vista para o jardim, para treinar postura, força e mobilidade.', 8, 'Estúdio de Pilates da ANIMA com reformers de madeira, o brasão na parede de tijolo e janelas para o jardim', 1536, 1024, 'ev2'],
-    ['espaco-infantil', 'De 4 a 12 anos', 'Espaço infantil', 'Balanços suspensos, rede sensorial e parede de escalada infantil.', 2, 'Espaço infantil da ANIMA com balanços suspensos, parede de escalada e peças de equilíbrio', 1536, 1024, 'ev2'],
-    ['recovery', 'Pós-treino', 'Recovery', 'Sauna, banho de gelo e sala de recovery para depois do treino.', 5, 'Recovery da ANIMA com sauna de vidro e duas banheiras de gelo', 1536, 1024, 'ev2'],
-    ['mezanino', 'Comunidade', 'Mezanino', 'Do mezanino, a vista do tatame: disciplina, respeito e superação coletiva.', 7, 'Vista do mezanino da ANIMA para o tatame, com banco de madeira e guarda-corpo', 1536, 1024, 'ev2']
+    ['fachada', 'Rua Enxovia, 394', tr('Fachada'), tr('Prédio de tijolo na esquina, com o brasão iluminado e a entrada de vidro para a recepção.'), 7, tr('Fachada de tijolo da ANIMA na esquina, com o brasão iluminado, o nome Family Martial Arts Club e a porta de vidro da recepção'), 1448, 1086, 'ev3'],
+    ['recepcao', tr('Boas-vindas'), tr('Recepção'), tr('A entrada do clube, onde começa a aula experimental: condição especial e agendamento pelo WhatsApp.'), 7, tr('Entrada da ANIMA com nichos para os tênis, tatame, sacos de pancada e o balcão da recepção'), 1536, 1024, 'ev2'],
+    ['tatame', tr('Artes marciais e Yoga'), tr('Tatame'), tr('Onde acontecem Jiu-Jítsu, Judô, Kickboxing e Defesa Pessoal, com graduação por faixa, e também as aulas de Yoga.'), 0, tr('Tatame amplo da ANIMA com janelas para o jardim e o brasão iluminado na parede'), 1536, 1024, 'ev2', [9]],
+    ['dojo', tr('Vista para o jardim'), 'Dojo', tr('Tatame com vista para o jardim, cercado por um corredor de madeira, para as artes marciais e as aulas de Yoga.'), 0, tr('Dojo da ANIMA visto do corredor de madeira, com guarda-corpo, janelas para o jardim e o brasão na parede'), 1536, 1024, 'ev2', [9]],
+    ['mentoria', tr('Acompanhamento'), tr('Mentoria'), tr('Acompanhamento próximo, do infantil ao competidor avançado, num espaço reservado com vista para o tatame.'), 0, tr('Sala de conversa da ANIMA com duas poltronas e vista para o tatame pelo vidro'), 1536, 1024, 'ev2'],
+    ['boxe-luvas', tr('Masculino e feminino'), tr('Boxe'), tr('Ringue e sacos de pancada para o treino técnico e o condicionamento.'), 1, tr('Área de boxe da ANIMA com ringue, sacos de pancada e o brasão iluminado'), 1536, 1024, 'ev2'],
+    ['musculacao', 'Personal trainer', tr('Área de força'), tr('Racks, anilhas, halteres e bancos para o treino de força.'), 4, tr('Área de força da ANIMA com racks, anilhas, halteres, bancos e o brasão na parede de tijolo'), 1536, 1024, 'ev2'],
+    ['calistenia-parque', tr('Corpo & mente'), tr('Parque de calistenia'), tr('Barra fixa, paralelas e anéis olímpicos dentro do clube.'), 3, tr('Parque de calistenia da ANIMA com estrutura de barras, anéis, paralelas e kettlebells'), 1536, 1024, 'ev2'],
+    ['pilates', tr('Estúdio'), 'Pilates', tr('Reformers de madeira, parede de tijolo e vista para o jardim, para treinar postura, força e mobilidade.'), 8, tr('Estúdio de Pilates da ANIMA com reformers de madeira, o brasão na parede de tijolo e janelas para o jardim'), 1536, 1024, 'ev2'],
+    ['espaco-infantil', tr('De 4 a 12 anos'), tr('Espaço infantil'), tr('Balanços suspensos, rede sensorial e parede de escalada infantil.'), 2, tr('Espaço infantil da ANIMA com balanços suspensos, parede de escalada e peças de equilíbrio'), 1536, 1024, 'ev2'],
+    ['recovery', tr('Pós-treino'), 'Recovery', tr('Sauna, banho de gelo e sala de recovery para depois do treino.'), 5, tr('Recovery da ANIMA com sauna de vidro e duas banheiras de gelo'), 1536, 1024, 'ev2'],
+    ['mezanino', tr('Comunidade'), tr('Mezanino'), tr('Do mezanino, a vista do tatame: disciplina, respeito e superação coletiva.'), 7, tr('Vista do mezanino da ANIMA para o tatame, com banco de madeira e guarda-corpo'), 1536, 1024, 'ev2']
   ];
   var N = S.length, bgs = document.getElementById('evBgs'), row = document.getElementById('evCards'), copy = document.getElementById('evCopy');
   var K = document.getElementById('evK'), T = document.getElementById('evT'), Dd = document.getElementById('evD'), go = document.getElementById('evGo');
@@ -2144,7 +2710,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   }
   function card(i){
     var li = document.createElement('li'); li.className = 'ev-c'; li.setAttribute('data-i', i);
-    li.innerHTML = '<button type="button" style="background-image:url(' + src(i) + ')" aria-label="Ver ' + esc(S[i][2]) + '"><span><small>' + esc(S[i][1]) + '</small><b>' + esc(S[i][2]) + '</b></span></button>';
+    li.innerHTML = '<button type="button" style="background-image:url(' + src(i) + ')" aria-label="' + tr('Ver ') + esc(S[i][2]) + '"><span><small>' + esc(S[i][1]) + '</small><b>' + esc(S[i][2]) + '</b></span></button>';
     li.firstChild.addEventListener('click', function(){ var k = cards.indexOf(li); if (k >= 0) next(k); });
     return li;
   }
@@ -2161,7 +2727,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
     var rows = t.list.map(function(x){ return x[0]; }).concat(t.pts).slice(0, 4), nm = [t.n];
     /* espaços que recebem outra modalidade (o Yoga no tatame e no dojo): o nome dela entra no título e na lista */
     (S[i][9] || []).forEach(function(j){ var u = window.__ring.theme(j); if (u){ nm.push(u.n); rows.push(u.n); } });
-    sheet.innerHTML = '<p class="ev-sh"><span class="lab">O que inclui</span><b>' + esc(nm.join(' e ')) + '</b></p><ul class="tk">' + rows.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+    sheet.innerHTML = '<p class="ev-sh"><span class="lab">' + tr('O que inclui') + '</span><b>' + esc(nm.join(' e ')) + '</b></p><ul class="tk">' + rows.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
     if (ctaA){ ctaA.hidden = false; ctaA.href = 'https://wa.me/5511943870655?text=' + encodeURIComponent(t.msg); ctaA.textContent = t.cta; }
   }
   function build(){
@@ -2322,25 +2888,25 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
 (function(){
   var bill = document.getElementById('bill'); if (!bill) return;
   var btns = [].slice.call(bill.querySelectorAll('button')), D = {mensal: 0, trimestral: .1, anual: .2};
-  var NOTE = {mensal: 'Cobrança mensal, sem fidelidade', trimestral: 'Cobrança trimestral, 10% de desconto', anual: 'Cobrança anual, 20% de desconto'};
+  var NOTE = {mensal: tr('Cobrança mensal, sem fidelidade'), trimestral: tr('Cobrança trimestral, 10% de desconto'), anual: tr('Cobrança anual, 20% de desconto')};
   var vals = [].slice.call(document.querySelectorAll('#planos .price .val')), notes = [].slice.call(document.querySelectorAll('#planos [data-note]'));
   function move(b){ if (!b) return; bill.style.setProperty('--x', b.offsetLeft + 'px'); bill.style.setProperty('--w', b.offsetWidth + 'px'); }
   function set(p){
     var d = D[p] || 0;
     vals.forEach(function(el){
       var to = Math.round(parseInt(el.getAttribute('data-base'), 10) * (1 - d)), from = parseInt(el.textContent.replace(/\D/g, ''), 10) || to, t0 = performance.now();
-      if (RM || from === to){ el.textContent = to.toLocaleString('pt-BR'); return; }
-      (function f(now){ var t = clamp((now - t0) / 700, 0, 1), e = 1 - Math.pow(1 - t, 3); el.textContent = Math.round(from + (to - from) * e).toLocaleString('pt-BR'); if (t < 1) requestAnimationFrame(f); })(t0);
+      if (RM || from === to){ el.textContent = to.toLocaleString(LOC); return; }
+      (function f(now){ var t = clamp((now - t0) / 700, 0, 1), e = 1 - Math.pow(1 - t, 3); el.textContent = Math.round(from + (to - from) * e).toLocaleString(LOC); if (t < 1) requestAnimationFrame(f); })(t0);
     });
     notes.forEach(function(n){ n.textContent = NOTE[p]; });
     tots.forEach(function(t){ tot(t, p); });
   }
   /* total que de fato é cobrado no cartão: trimestral (3 meses com 10% de desconto) e anual (12 meses com 20%); o período escolhido fica em destaque */
   var tots = [].slice.call(document.querySelectorAll('#planos [data-tot]'));
-  function brl(n){ return 'R$ ' + n.toLocaleString('pt-BR'); }
+  function brl(n){ return 'R$ ' + n.toLocaleString(LOC); }
   function tot(t, p){
     var base = parseInt(t.getAttribute('data-tot'), 10), q = Math.round(base * .9) * 3, y = Math.round(base * .8) * 12;
-    t.innerHTML = '<span' + (p === 'trimestral' ? ' class="on"' : '') + '>Trimestral: <b>' + brl(q) + '</b> a cada 3 meses</span><span' + (p === 'anual' ? ' class="on"' : '') + '>Anual: <b>' + brl(y) + '</b> por ano</span>';
+    t.innerHTML = '<span' + (p === 'trimestral' ? ' class="on"' : '') + '>' + tr('Trimestral') + ': <b>' + brl(q) + '</b> ' + tr('a cada 3 meses') + '</span><span' + (p === 'anual' ? ' class="on"' : '') + '>' + tr('Anual') + ': <b>' + brl(y) + '</b> ' + tr('por ano') + '</span>';
   }
   tots.forEach(function(t){ tot(t, 'mensal'); });
   btns.forEach(function(b){ b.addEventListener('click', function(){ btns.forEach(function(x){ x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); move(b); set(b.getAttribute('data-p')); }); });
@@ -2432,15 +2998,15 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   var box = document.getElementById('unitsMap'), list = document.getElementById('unitsList'), card = document.createElement('div'); if (!box || !list) return; card.className = 'units-d'; card.setAttribute('aria-live', 'polite');
   var NS = 'http://www.w3.org/2000/svg', LAND = 'M182 107L195 118L202 118L211 113L215 116L214 120L216 120L225 110L248 99L253 89L267 83L268 76L252 74L247 46L236 35L233 29L239 32L248 33L252 38L269 37L278 46L281 46L285 35L291 32L299 33L313 28L320 23L327 22L336 13L334 5L336 5L349 4L352 8L348 22L359 26L359 30L363 37L356 46L352 69L355 78L358 80L360 93L371 103L380 107L389 105L389 101L393 97L401 99L402 96L412 94L417 88L423 86L430 90L439 88L452 91L453 86L448 80L452 74L458 76L476 72L484 79L498 84L506 78L513 80L517 78L520 82L526 82L534 76L542 57L562 28L564 28L570 33L582 83L588 91L601 96L602 108L593 117L581 132L568 140L551 173L545 173L534 178L545 180L552 178L578 162L583 183L590 189L600 185L607 187L617 182L609 206L613 202L619 187L625 185L632 176L638 179L641 176L638 174L638 167L647 157L660 155L664 158L663 154L668 154L679 158L684 163L694 164L708 172L712 173L716 182L722 175L731 182L729 184L732 183L735 190L730 196L732 199L738 193L739 198L736 199L734 204L731 220L738 213L743 201L746 202L744 210L750 204L762 202L764 199L775 201L792 209L801 208L811 212L836 209L849 211L886 233L896 246L907 255L915 258L918 263L932 268L958 269L966 280L977 324L976 342L973 353L968 366L957 382L953 386L950 385L950 390L937 406L924 414L913 429L913 425L905 447L891 466L885 469L884 464L880 460L876 465L878 468L870 485L873 486L871 497L874 496L871 512L875 543L868 577L869 590L856 604L853 638L848 642L838 663L828 672L824 681L822 687L823 700L806 708L799 715L800 720L797 724L774 725L770 719L767 720L768 725L751 728L749 727L757 726L752 723L733 727L732 731L734 733L716 741L712 746L700 746L678 757L650 778L651 781L644 787L645 785L639 784L638 788L631 786L632 789L640 792L633 798L635 801L634 807L631 809L633 813L636 833L634 855L630 868L618 876L606 888L593 915L577 937L549 958L549 951L558 950L568 942L571 933L576 932L577 927L583 922L582 915L585 916L586 911L574 914L568 905L568 911L571 914L568 924L566 922L563 933L551 940L545 953L547 960L534 985L516 1000L512 998L512 985L522 974L511 966L507 957L495 952L486 942L472 937L461 926L451 932L450 924L431 907L423 908L421 912L411 909L432 890L454 863L459 863L458 859L473 850L480 842L493 839L505 831L508 825L509 810L503 794L497 790L490 793L486 791L495 752L485 746L474 751L466 750L460 723L461 717L456 709L445 707L440 702L435 706L428 707L403 703L406 674L398 653L405 648L398 642L409 624L407 621L414 603L406 585L402 585L392 578L390 565L393 554L348 554L346 533L338 524L345 523L339 490L325 483L308 484L300 474L283 470L276 462L269 462L261 457L254 458L242 456L240 451L228 444L218 425L220 420L217 406L221 397L218 386L189 391L168 403L161 411L152 411L146 418L138 422L123 418L105 417L97 421L91 418L88 419L88 389L91 379L73 393L50 394L50 389L45 381L25 378L30 371L30 368L16 351L10 341L12 337L5 331L6 326L12 325L11 314L26 303L24 294L30 282L33 269L58 253L80 249L84 245L94 244L98 248L105 248L119 169L113 151L102 141L103 123L117 119L125 122L125 116L121 111L108 111L108 94L149 94L147 91L149 87L155 93L169 84L176 97L176 108L182 107ZM609 144L622 142L640 146L635 161L629 169L629 173L624 177L620 174L619 179L612 177L610 182L605 184L598 181L587 184L581 170L582 167L586 166L580 164L580 161L584 145L594 141L609 144Z', P = {"sp": [683, 740], "fl": [636, 843], "rp": [654, 679], "bs": [652, 541], "mc": [954, 384], "pa": [569, 905]};
   var U = [
-    ['sp', 'São Paulo', 'SP', 'Vila São Francisco', 'Próxima inauguração', '8 de janeiro de 2027', 92, 'Primeira unidade da rede. Clube família com artes marciais, performance e bem-estar no mesmo endereço.', ['fl']],
-    ['fl', 'Florianópolis', 'SC', 'Santa Catarina', 'Em breve', '30 de outubro de 2027', 68, 'A ANIMA chega à Ilha com o mesmo padrão de clube família, do tatame ao recovery.', ['sp', 'rp']],
-    ['rp', 'Ribeirão Preto', 'SP', 'Interior de São Paulo', 'Em breve', '15 de dezembro de 2027', 58, 'Expansão no interior paulista, para famílias que treinam juntas o ano inteiro.', ['fl', 'bs']],
-    ['bs', 'Brasília', 'DF', 'Distrito Federal', 'Em breve', '25 de janeiro de 2028', 48, 'A capital ganha um clube ANIMA com a mesma entrega de artes, performance e bem-estar.', ['rp', 'mc']],
-    ['mc', 'Maceió', 'AL', 'Alagoas', 'Em breve', '10 de março de 2028', 36, 'Nordeste na rota da rede: inauguração confirmada com o padrão nacional ANIMA.', ['bs', 'pa']],
-    ['pa', 'Porto Alegre', 'RS', 'Rio Grande do Sul', 'Em breve', '21 de abril de 2028', 28, 'A rede fecha o ciclo Sul com um clube família em Porto Alegre.', ['mc']]
+    ['sp', 'São Paulo', 'SP', 'Vila São Francisco', tr('Próxima inauguração'), tr('8 de janeiro de 2027'), 92, tr('Primeira unidade da rede. Clube família com artes marciais, performance e bem-estar no mesmo endereço.'), ['fl']],
+    ['fl', 'Florianópolis', 'SC', 'Santa Catarina', tr('Em breve'), tr('30 de outubro de 2027'), 68, tr('A ANIMA chega à Ilha com o mesmo padrão de clube família, do tatame ao recovery.'), ['sp', 'rp']],
+    ['rp', 'Ribeirão Preto', 'SP', tr('Interior de São Paulo'), tr('Em breve'), tr('15 de dezembro de 2027'), 58, tr('Expansão no interior paulista, para famílias que treinam juntas o ano inteiro.'), ['fl', 'bs']],
+    ['bs', 'Brasília', 'DF', 'Distrito Federal', tr('Em breve'), tr('25 de janeiro de 2028'), 48, tr('A capital ganha um clube ANIMA com a mesma entrega de artes, performance e bem-estar.'), ['rp', 'mc']],
+    ['mc', 'Maceió', 'AL', 'Alagoas', tr('Em breve'), tr('10 de março de 2028'), 36, tr('Nordeste na rota da rede: inauguração confirmada com o padrão nacional ANIMA.'), ['bs', 'pa']],
+    ['pa', 'Porto Alegre', 'RS', 'Rio Grande do Sul', tr('Em breve'), tr('21 de abril de 2028'), 28, tr('A rede fecha o ciclo Sul com um clube família em Porto Alegre.'), ['mc']]
   ], by = {}, btn = {}, dot = {}, sel = '';
   function el(n, a, p){ var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
-  var svg = el('svg', {viewBox: '-30 -20 1060 1050', role: 'group', 'aria-label': 'Mapa do Brasil com as próximas unidades ANIMA'});
+  var svg = el('svg', {viewBox: '-30 -20 1060 1050', role: 'group', 'aria-label': tr('Mapa do Brasil com as próximas unidades ANIMA')});
   box.appendChild(svg); el('path', {'class': 'br-land', d: LAND}, svg);
   var arcs = U.slice(1).map(function(u, i){
     var a = P[U[i][0]], b = P[u[0]], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1];
@@ -2472,9 +3038,9 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   function pick(k){
     if (k === sel) return; sel = k; var u = by[k]; route(pos[k]);
     U.forEach(function(x){ btn[x[0]].setAttribute('aria-pressed', x[0] === k ? 'true' : 'false'); dot[x[0]].classList.toggle('on', x[0] === k); });
-    card.innerHTML = '<span class="st' + (u[4] === 'Em breve' ? ' soon' : '') + '">' + u[4] + '</span><span class="ar">' + u[2] + ', ' + esc(u[3]) + '</span><p>' + esc(u[7]) + '</p>' +
-      '<div class="bar"><div><span>Andamento da inauguração</span><b>' + u[6] + '%</b></div><i></i></div>' +
-      '<p class="nx">Unidades conectadas:' + u[8].map(function(n){ return '<button type="button" data-k="' + n + '">' + esc(by[n][1]) + '</button>'; }).join('') + '</p>';
+    card.innerHTML = '<span class="st' + (u[4] === tr('Em breve') ? ' soon' : '') + '">' + u[4] + '</span><span class="ar">' + u[2] + ', ' + esc(u[3]) + '</span><p>' + esc(u[7]) + '</p>' +
+      '<div class="bar"><div><span>' + tr('Andamento da inauguração') + '</span><b>' + u[6] + '%</b></div><i></i></div>' +
+      '<p class="nx">' + tr('Unidades conectadas:') + u[8].map(function(n){ return '<button type="button" data-k="' + n + '">' + esc(by[n][1]) + '</button>'; }).join('') + '</p>';
     btn[k].parentNode.appendChild(card); var bar = card.querySelector('.bar i'); requestAnimationFrame(function(){ bar.style.setProperty('--v', u[6] + '%'); });
     [].forEach.call(card.querySelectorAll('.nx button'), function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-k')); }); });
   }
@@ -2669,7 +3235,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   function pts(s){ var o = [], i; for (i = 0; i + 3 < s.length; i += 4) o.push([parseInt(s.substr(i, 2), 36), parseInt(s.substr(i + 2, 2), 36)]); return o; }
   function d(p){ return 'M' + p.map(function(q){ return q[0] + ' ' + q[1]; }).join('L'); }
   DATA.split(';').forEach(function(w){ var c = w.charAt(0), p = pts(w.slice(1)); if (c === 'A') routes[0] = p; else if (c === 'B') routes[1] = p; else (ways[c] = ways[c] || []).push(p); });
-  var svg = el('svg', {viewBox: '47 47 913 1000', role: 'img', 'aria-label': 'Mapa da região da Rua Enxovia, 394, com as rotas a pé desde as estações Morumbi e Borba Gato'});
+  var svg = el('svg', {viewBox: '47 47 913 1000', role: 'img', 'aria-label': tr('Mapa da região da Rua Enxovia, 394, com as rotas a pé desde as estações Morumbi e Borba Gato')});
   box.insertBefore(svg, box.firstChild);
   ORDER.split('').forEach(function(c){ if (ways[c]) el('path', {d: ways[c].map(d).join('')}, el('g', {'class': 'mp-' + c.toLowerCase()}, svg)); });
   /* nome de rua: encosta no trecho mais próximo daquele tipo e segue a direção dele */
@@ -2685,7 +3251,7 @@ function riseIn(el, delay){ if (!el) return; el.classList.remove('in'); el.style
   el('text', {'class': 'mp-lb', 'text-anchor': 'middle', transform: 'translate(292 514) rotate(47.4)', dy: '-9'}, svg).textContent = 'Rua Enxovia';
   el('text', {'class': 'mp-poi', 'text-anchor': 'middle', x: 457, y: 229}, svg).textContent = 'Morumbi Shopping';
   var ghost = el('path', {'class': 'mp-ghost'}, svg), route = el('path', {'class': 'mp-route'}, svg);
-  var ST = [['Estação Morumbi', 'start', 18], ['Estação Borba Gato', 'end', -18]].map(function(s, i){
+  var ST = [[tr('Estação Morumbi'), 'start', 18], [tr('Estação Borba Gato'), 'end', -18]].map(function(s, i){
     var p = routes[i][0], g = el('g', {'class': 'mp-st'}, svg); el('circle', {cx: p[0], cy: p[1], r: 9}, g);
     el('text', {x: p[0] + s[2], y: p[1] + 6, 'text-anchor': s[1]}, g).textContent = s[0]; return g;
   });
@@ -2782,10 +3348,10 @@ Scrub.measure();
 
 /* ============ memoriais da franquia: o PDF abre aqui mesmo, num visualizador com as páginas em sequência ============ */
 (function(){
-  var links = [].slice.call(document.querySelectorAll('#franquia .fr a[href$=".pdf"]')), dlg = document.getElementById('pdfv'); if (!links.length || !dlg) return;
-  var B = document.getElementById('pdfvB'), T = document.getElementById('pdfvT'), Nn = document.getElementById('pdfvN');
+  var links = [].slice.call(document.querySelectorAll('#franquia .fr a[href$=".pdf"], a[data-pdf]')), dlg = document.getElementById('pdfv'); if (!links.length || !dlg) return;
+  var B = document.getElementById('pdfvB'), T = document.getElementById('pdfvT'), K = document.getElementById('pdfvK'), Nn = document.getElementById('pdfvN');
   var lib = null, task = null, doc = null, io = null, token = 0, pages = [], opener = null;
-  function mb(n){ return (n / 1048576).toLocaleString('pt-BR', {maximumFractionDigits: 1}); }
+  function mb(n){ return (n / 1048576).toLocaleString(LOC, {maximumFractionDigits: 1}); }
   function status(html){ B.innerHTML = '<p class="pdfv-st">' + html + '</p>'; }
   function loadLib(){
     if (lib) return lib;
@@ -2799,9 +3365,9 @@ Scrub.measure();
   }
   function count(){
     if (!doc || !pages.length) return;
-    var top = B.scrollTop + B.clientHeight * .35, k = 0;
+    var top = B.scrollTop + Math.min(B.clientHeight * .35, pages[0].offsetHeight * .5), k = 0;
     for (var i = 0; i < pages.length; i++){ if (pages[i].offsetTop <= top) k = i; else break; }
-    Nn.textContent = 'Página ' + (k + 1) + ' de ' + doc.numPages;
+    Nn.textContent = tr('Página ') + (k + 1) + tr(' de ') + doc.numPages;
   }
   function draw(el){
     if (el._on || !doc) return; el._on = true;
@@ -2822,12 +3388,12 @@ Scrub.measure();
     if (el._rt){ el._rt.cancel(); el._rt = null; }
     var cv = el.querySelector('canvas'); if (cv){ cv.width = 0; cv.height = 0; }
   }
-  function build(){
+  function build(ar){
     B.innerHTML = ''; pages = [];
     for (var i = 1; i <= doc.numPages; i++){
       var el = document.createElement('div'); el.className = 'pdfv-pg'; el.setAttribute('data-p', i);
-      el.setAttribute('role', 'img'); el.setAttribute('aria-label', 'Página ' + i + ' de ' + doc.numPages);
-      B.appendChild(el); pages.push(el);
+      el.setAttribute('role', 'img'); el.setAttribute('aria-label', tr('Página ') + i + tr(' de ') + doc.numPages);
+      if (ar) el.style.aspectRatio = ar; B.appendChild(el); pages.push(el);
     }
     io = new IntersectionObserver(function(en){ en.forEach(function(e){ if (e.isIntersecting) draw(e.target); else free(e.target); }); }, {root: B, rootMargin: '150% 0px'});
     pages.forEach(function(el){ io.observe(el); });
@@ -2835,18 +3401,21 @@ Scrub.measure();
   }
   function open(a){
     var my = ++token; opener = a;
-    var name = a.querySelector('span'); T.textContent = name ? name.textContent : 'Memorial';
-    Nn.textContent = ''; status('Carregando o memorial…');
+    /* memoriais: o nome vem do cartão; catálogo: chamada e nome vêm do próprio link, e a janela abre mais larga porque as páginas são deitadas */
+    var name = a.querySelector('span'), dk = a.getAttribute('data-k'), dt = a.getAttribute('data-t');
+    K.textContent = dk ? tr(dk) : tr('Memorial de investimento'); T.textContent = dt ? tr(dt) : (name ? name.textContent : tr('Memorial'));
+    dlg.classList.toggle('wide', a.getAttribute('data-pdf') === 'wide');
+    Nn.textContent = ''; status(tr('Carregando o memorial…'));
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     B.scrollTop = 0; B.focus({preventScroll: true});
     loadLib().then(function(L){
       if (my !== token) return null;
       task = L.getDocument({url: a.href});
-      task.onProgress = function(p){ if (my !== token || !p.loaded) return; status('Carregando o memorial: ' + mb(p.loaded) + (p.total ? ' de ' + mb(p.total) : '') + ' MB'); };
+      task.onProgress = function(p){ if (my !== token || !p.loaded) return; status(tr('Carregando o memorial: ') + mb(p.loaded) + (p.total ? tr(' de ') + mb(p.total) : '') + ' MB'); };
       return task.promise;
-    }).then(function(d){ if (!d || my !== token) return; doc = d; build(); }, function(){
+    }).then(function(d){ if (!d || my !== token) return null; doc = d; return d.getPage(1); }).then(function(pg){ if (!pg || my !== token) return; var v = pg.getViewport({scale: 1}); build(v.width + '/' + v.height); }, function(){
       if (my !== token) return;
-      status('Não foi possível mostrar o memorial aqui. <a href="' + a.getAttribute('href') + '" target="_blank" rel="noopener">Abrir o arquivo</a>');
+      status(tr('Não foi possível mostrar o memorial aqui.') + ' <a href="' + a.getAttribute('href') + '" target="_blank" rel="noopener">' + tr('Abrir o arquivo') + '</a>');
     });
   }
   function shut(){ if (dlg.close) dlg.close(); else { dlg.removeAttribute('open'); reset(); } }
